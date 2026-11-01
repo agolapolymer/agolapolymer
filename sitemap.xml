@@ -1,168 +1,311 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://agolapolymer.in/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/use-cases.html</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Plastic Raw Material Exporters India &amp; Polymer Wholesale Suppliers Global Market</image:title>
+      <image:caption>Agola Polymer - Certified virgin polymer granules suppliers &amp; plastic raw material exporters India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/logo.png</image:loc>
+      <image:title>Agola Polymer Logo</image:title>
+      <image:caption>Polymer wholesale suppliers global market &amp; LLDPE manufacturer India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/pricing.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/products.html</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/pricing-banner.jpg</image:loc>
+      <image:title>Polymer Live Price Today - Global Polymer Market Price Index Live</image:title>
+      <image:caption>Daily polymer rates live, plastic raw material price index, ICIS polymer pricing live &amp; Platts polymer index live</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/calculator.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/calculator-banner.jpg</image:loc>
+      <image:title>Custom Polymer Resin Price Calculator &amp; Bag Weight Formula</image:title>
+      <image:caption>Custom polymer resin price calculator for LLDPE, HDPE, and PP packaging films</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/products.html</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-rolls.jpg</image:loc>
+      <image:title>LLDPE Film Rolls Manufacturers &amp; Prices - Heavy Duty LLDPE Resin Rates</image:title>
+      <image:caption>Certified virgin polymer granules suppliers &amp; plastic raw material exporters India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/products-banner.jpg</image:loc>
+      <image:title>Industrial Grade Plastic Raw Material Suppliers Catalog</image:title>
+      <image:caption>Complete range of LLDPE liner rolls, industrial liner bags, and technical films</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/use-cases.html</loc>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/use-cases-banner.jpg</image:loc>
+      <image:title>Industrial Polymer Packaging Applications &amp; Export Solutions</image:title>
+      <image:caption>B2B polymer marketplace live rates and industrial applications</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/about.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/about-partnership.jpg</image:loc>
+      <image:title>Agola Polymer Manufacturing Facility in Morbi, Gujarat, India</image:title>
+      <image:caption>Plastic raw material exporters India - State-of-the-art extrusion plant</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-banner.jpg</image:loc>
+      <image:title>Polymer Industry Insights, Feedstock Rates &amp; Packaging Guides</image:title>
+      <image:caption>Global polymer market price trends and technical packaging articles</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/faq.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/contact.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/ld-liner-roll.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-ld-liner.jpg</image:loc>
+      <image:title>LLDPE Film Rolls Manufacturers &amp; Prices - Linear Low Density Polyethylene Market Rate</image:title>
+      <image:caption>Continuous tubular LD liner roll wholesale and export from Morbi Gujarat</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/industrial-liner-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-industrial.jpg</image:loc>
+      <image:title>Industrial Grade Plastic Raw Material Suppliers - Heavy Duty LLDPE Resin Rates</image:title>
+      <image:caption>Heavy-duty drum and carton liner bags manufacturer Gujarat</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/custom-liner-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-custom.jpg</image:loc>
+      <image:title>Custom Polymer Resin Price Calculator - Bulk Polymer Importers and Distributors</image:title>
+      <image:caption>Custom engineered LLDPE liner bags manufacturer India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/ld-shrink-film.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-shrink-film.jpg</image:loc>
+      <image:title>LDPE Injection Grade Live Rate - Blow Molding Polyethylene Market Value</image:title>
+      <image:caption>Biaxial thermal shrink film rolls for bottle and tile bundling</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/courier-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-courier-bag.jpg</image:loc>
+      <image:title>B2B Polymer Marketplace Live Rates - Plastic Raw Material Exporters India</image:title>
+      <image:caption>Tamper-evident poly courier bags with POD pocket wholesale</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/cling-film.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-cling-film.jpg</image:loc>
+      <image:title>Thermoplastic Daily Pricing - Virgin LLDPE Granules Price Trend</image:title>
+      <image:caption>Food-grade transparent PE cling film roll wholesale price</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/stretch-film.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-stretch-film.jpg</image:loc>
+      <image:title>LLDPE Film Price USD/MT - Polyethylene Spot Price Global - PE Resin Market Price Today</image:title>
+      <image:caption>High-dart pallet wrapping stretch film roll wholesale exporter India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/silage-film.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-silage-film.jpg</image:loc>
+      <image:title>International Plastic Granules Trade Price - Certified Virgin Polymer Granules Suppliers</image:title>
+      <image:caption>UV-stabilized agricultural green fodder silage stretch film exporter</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/printed-ld-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-printed-bag.jpg</image:loc>
+      <image:title>Plastic Raw Material Exporters India - Polymer Wholesale Suppliers Global Market</image:title>
+      <image:caption>Custom printed LDPE bags manufacturer with flexographic printing</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/mulch-film.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-mulch-film.jpg</image:loc>
+      <image:title>Polyolefin Market Pricing Today - High Molecular Weight HDPE Price</image:title>
+      <image:caption>Silver-black agricultural mulch film rolls supplier India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/shopping-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-shopping-bag.jpg</image:loc>
+      <image:title>Buy Polymer Resin Online Live Quote - Domestic and International Polymer Rates</image:title>
+      <image:caption>Wholesale retail plastic packaging shopping bags manufacturer</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/garbage-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-garbage-bag.jpg</image:loc>
+      <image:title>Black Masterbatch LLDPE Price - Heavy Duty Institutional Garbage Bags</image:title>
+      <image:caption>Institutional black garbage bags and hospital waste bags supplier</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/food-grade-liner-bag.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-food-grade.jpg</image:loc>
+      <image:title>Certified Virgin Polymer Granules Suppliers - Buy Polymer Resin Online Live Quote</image:title>
+      <image:caption>FDA compliant cleanroom food grade PE liner bags manufacturer</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/how-to-choose-lldpe-liner-bags.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-lldpe-liner-guide.jpg</image:loc>
+      <image:title>How to Choose LLDPE Liner Bags - Heavy Duty LLDPE Resin Rates</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-liner-roll-ultimate-guide.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-ld-liner-roll-guide.jpg</image:loc>
+      <image:title>LD Liner Roll Guide - Linear Low Density Polyethylene Market Rate</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-shrink-stretch-film-transit-damage.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-shrink-stretch-film.jpg</image:loc>
+      <image:title>LD Shrink &amp; Stretch Film - LLDPE Film Price USD/MT</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/silage-mulch-film-crop-yield-guide.html</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-silage-mulch-film.jpg</image:loc>
+      <image:title>Agricultural Silage &amp; Mulch Film - Polyolefin Market Pricing Today</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-global-polymer-prices.jpg</image:loc>
+      <image:title>Global Polymer Prices Today - Live LLDPE, LDPE, HDPE Resin Rates &amp; Calculator</image:title>
+      <image:caption>Check global polymer prices, live resin rates, and calculate plastic raw material costs with our polymer price calculator</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/crude-oil-volatility-lldpe-plastic-manufacturing-impact.html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-crude-oil-impact.jpg</image:loc>
+      <image:title>Crude Oil Impact on Polymer Prices - Polymer Feedstock Market Rates</image:title>
+      <image:caption>How crude oil volatility and petrochemical feedstock affect global polymer market prices</image:caption>
+    </image:image>
   </url>
 </urlset>
