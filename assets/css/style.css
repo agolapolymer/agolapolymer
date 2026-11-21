@@ -3364,5 +3364,384 @@ select.form-control {
   border: 0 !important;
 }
 
+/* ==========================================================================
+   Pan-India Supply & State-Wise Network Section
+   Luxury Monochrome B2B Theme
+   ========================================================================== */
+.network-section {
+  padding: 85px 0;
+  background-color: #F8F8FA;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.network-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.network-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.network-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+.network-stat-card .stat-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #0A0A0C;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.network-stat-card .stat-content strong {
+  display: block;
+  font-size: 0.95rem;
+  color: #0A0A0C;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.network-stat-card .stat-content span {
+  display: block;
+  font-size: 0.8rem;
+  color: #71717A;
+  line-height: 1.35;
+}
+
+/* Search & Tabs Controls Box */
+.network-controls-box {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+}
+
+.network-search-wrap {
+  position: relative;
+  max-width: 620px;
+  margin: 0 auto 20px;
+}
+
+.network-search-wrap .search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #71717A;
+  pointer-events: none;
+}
+
+.network-search-input {
+  width: 100%;
+  padding: 13px 44px 13px 46px;
+  border: 2px solid #E4E4E7;
+  border-radius: 9999px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: #0A0A0C;
+  background: #F8F8FA;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.network-search-input:focus {
+  outline: none;
+  background: #FFFFFF;
+  border-color: #0A0A0C;
+  box-shadow: 0 0 0 3px rgba(10, 10, 12, 0.08);
+}
+
+.btn-clear-search {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #E4E4E7;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: #0A0A0C;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-clear-search:hover {
+  background: #0A0A0C;
+  color: #FFFFFF;
+}
+
+.network-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.network-tab {
+  padding: 7px 15px;
+  border-radius: 9999px;
+  border: 1px solid #E4E4E7;
+  background: #FFFFFF;
+  color: #3F3F46;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.network-tab:hover,
+.network-tab.active {
+  background: #0A0A0C;
+  color: #FFFFFF;
+  border-color: #0A0A0C;
+}
+
+/* States Grid */
+.network-states-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.network-state-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.09);
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.02);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, opacity 0.3s ease;
+}
+
+.network-state-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+  border-color: rgba(0, 0, 0, 0.22);
+}
+
+.network-state-card.highlight-card {
+  border-color: #0A0A0C;
+  box-shadow: 0 0 0 2px #0A0A0C;
+}
+
+.state-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.state-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.state-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0A0A0C;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.state-badge-pill {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.06);
+  color: #18181B;
+}
+
+.state-badge-pill.hq-badge {
+  background: #0A0A0C;
+  color: #FFFFFF;
+}
+
+.state-lead-time {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #52525B;
+  background: #F4F4F6;
+  padding: 4px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.state-desc {
+  font-size: 0.85rem;
+  color: #71717A;
+  line-height: 1.45;
+  margin: 0 0 14px 0;
+}
+
+.state-cities-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #A1A1AA;
+  margin-bottom: 9px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.08);
+  padding-top: 10px;
+}
+
+.city-chips-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-content: flex-start;
+}
+
+.city-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  background: #F4F4F6;
+  border: 1px solid #E4E4E7;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #27272A;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.city-chip .pin {
+  font-size: 0.78rem;
+  opacity: 0.7;
+}
+
+.city-chip:hover {
+  background: #0A0A0C;
+  color: #FFFFFF;
+  border-color: #0A0A0C;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.city-chip.chip-matched {
+  background: #0A0A0C;
+  color: #FFFFFF;
+  border-color: #0A0A0C;
+  box-shadow: 0 0 0 2px rgba(10, 10, 12, 0.2);
+}
+
+/* Callout Banner */
+.network-cta-banner {
+  margin-top: 35px;
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 26px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.network-cta-text h4 {
+  font-size: 1.15rem;
+  color: #0A0A0C;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+}
+
+.network-cta-text p {
+  font-size: 0.9rem;
+  color: #52525B;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.network-cta-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+/* Selected Location Flash in RFQ */
+@keyframes rfqLocationPulse {
+  0% { background-color: #FFFFFF; }
+  50% { background-color: #FEF08A; border-color: #CA8A04; }
+  100% { background-color: #FFFFFF; }
+}
+
+.location-flash {
+  animation: rfqLocationPulse 1.2s ease-in-out;
+}
+
+/* Responsive Network Section */
+@media (max-width: 1024px) {
+  .network-states-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .network-stats-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .network-cta-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .network-cta-actions {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .network-states-grid {
+    grid-template-columns: 1fr;
+  }
+  .network-stats-bar {
+    grid-template-columns: 1fr;
+  }
+  .network-state-card {
+    padding: 18px;
+  }
+  .network-cta-actions .btn {
+    width: 100%;
+  }
+}
+
 
 

@@ -322,5 +322,151 @@ document.addEventListener('DOMContentLoaded', () => {
       window.open(whatsappUrl, '_blank');
     });
   }
+
+  // ==========================================================================
+  // Pan-India Supply Network - City Search & State Filter
+  // ==========================================================================
+  const networkSearchInput = document.getElementById('networkCitySearch');
+  const clearCitySearch = document.getElementById('clearCitySearch');
+  const networkTabs = document.querySelectorAll('.network-tab');
+  const stateCards = document.querySelectorAll('.network-state-card');
+  const cityChips = document.querySelectorAll('.city-chip');
+  const rfqLocationInput = document.getElementById('rfqLocation');
+
+  // 1. City Chip Click -> Auto-fill RFQ Delivery Location and smooth scroll (or WhatsApp on secondary pages)
+  if (cityChips.length > 0) {
+    cityChips.forEach(chip => {
+      chip.addEventListener('click', (e) => {
+        e.preventDefault();
+        const city = chip.getAttribute('data-city');
+        const state = chip.getAttribute('data-state');
+        const locationVal = `${city}, ${state}`;
+        
+        if (rfqLocationInput) {
+          rfqLocationInput.value = locationVal;
+          
+          // Visual indicator on input
+          rfqLocationInput.classList.remove('location-flash');
+          void rfqLocationInput.offsetWidth; // trigger reflow
+          rfqLocationInput.classList.add('location-flash');
+
+          // Scroll to RFQ section
+          const rfqSection = document.getElementById('rfq-section');
+          if (rfqSection) {
+            rfqSection.scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+              rfqLocationInput.focus();
+            }, 600);
+          }
+        } else {
+          // Open WhatsApp directly with inquiry for this city
+          const msg = `Hello Agola Polymer, I would like to inquire about bulk packaging orders and delivery rates for ${locationVal}.`;
+          window.open(`https://wa.me/919913945550?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+      });
+    });
+  }
+
+  // 2. Real-time City & State Search
+  if (networkSearchInput) {
+    networkSearchInput.addEventListener('input', (e) => {
+      const query = e.target.value.trim().toLowerCase();
+      
+      if (clearCitySearch) {
+        clearCitySearch.style.display = query ? 'flex' : 'none';
+      }
+
+      if (!query) {
+        // Reset all
+        stateCards.forEach(card => {
+          card.style.display = '';
+          card.classList.remove('highlight-card');
+        });
+        cityChips.forEach(chip => {
+          chip.classList.remove('chip-matched');
+          chip.style.display = '';
+        });
+        return;
+      }
+
+      // Deactivate tabs during active search
+      networkTabs.forEach(t => t.classList.remove('active'));
+
+      stateCards.forEach(card => {
+        const stateName = card.querySelector('.state-name')?.textContent.toLowerCase() || '';
+        const stateDesc = card.querySelector('.state-desc')?.textContent.toLowerCase() || '';
+        const chipsInCard = card.querySelectorAll('.city-chip');
+        let cardHasMatch = stateName.includes(query) || stateDesc.includes(query);
+
+        chipsInCard.forEach(chip => {
+          const city = (chip.getAttribute('data-city') || '').toLowerCase();
+          const state = (chip.getAttribute('data-state') || '').toLowerCase();
+          if (city.includes(query) || state.includes(query)) {
+            chip.classList.add('chip-matched');
+            chip.style.display = '';
+            cardHasMatch = true;
+          } else {
+            chip.classList.remove('chip-matched');
+            if (stateName.includes(query)) {
+              chip.style.display = '';
+            } else {
+              chip.style.display = 'none';
+            }
+          }
+        });
+
+        if (cardHasMatch) {
+          card.style.display = '';
+          card.classList.add('highlight-card');
+        } else {
+          card.style.display = 'none';
+          card.classList.remove('highlight-card');
+        }
+      });
+    });
+
+    if (clearCitySearch) {
+      clearCitySearch.addEventListener('click', () => {
+        networkSearchInput.value = '';
+        networkSearchInput.dispatchEvent(new Event('input'));
+        networkSearchInput.focus();
+        const allTab = document.querySelector('.network-tab[data-filter="all"]');
+        if (allTab) allTab.click();
+      });
+    }
+  }
+
+  // 3. State Region Filter Tabs
+  if (networkTabs.length > 0) {
+    networkTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        networkTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        // Clear search input if tab clicked
+        if (networkSearchInput) {
+          networkSearchInput.value = '';
+          if (clearCitySearch) clearCitySearch.style.display = 'none';
+        }
+
+        const filter = tab.getAttribute('data-filter');
+
+        cityChips.forEach(chip => {
+          chip.classList.remove('chip-matched');
+          chip.style.display = '';
+        });
+
+        stateCards.forEach(card => {
+          card.classList.remove('highlight-card');
+          const region = card.getAttribute('data-region');
+          if (filter === 'all' || region === filter) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  }
 });
 
