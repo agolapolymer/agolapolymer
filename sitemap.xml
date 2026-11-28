@@ -1,91 +1,103 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://agolapolymer.in/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
-      <image:title>Plastic Raw Material Exporters India &amp; Polymer Wholesale Suppliers Global Market</image:title>
+      <image:title>Agola Polymer — LLDPE Liner Bags &amp; Industrial Packaging Film Manufacturer India</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/pricing.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/pricing-banner.jpg</image:loc>
-      <image:title>Polymer Live Price Today - Global Polymer Market Price Index Live</image:title>
+      <image:title>Live Polymer Prices Today - Global LLDPE, LDPE, HDPE Resin Market Index</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/calculator.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/calculator-banner.jpg</image:loc>
-      <image:title>Custom Polymer Resin Price Calculator &amp; Bag Weight Formula</image:title>
+      <image:title>LLDPE Bag Weight, Micron, Gauge &amp; Polymer Price Calculator</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/products-hero.jpg</image:loc>
-      <image:title>Industrial Plastic Packaging Products &amp; LLDPE Film Rolls</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/products-banner.jpg</image:loc>
+      <image:title>Industrial Plastic Packaging Products &amp; LLDPE Film Rolls Catalog</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/about.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/about-hero.jpg</image:loc>
+      <image:loc>https://agolapolymer.in/assets/images/about-hero-banner.jpg</image:loc>
       <image:title>About Agola Polymer Morbi Gujarat India</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/use-cases.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/use-cases-banner.jpg</image:loc>
-      <image:title>Industrial Packaging Use Cases &amp; Applications</image:title>
+      <image:title>Industrial Packaging Use Cases &amp; Sector Applications</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/contact.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/contact-banner.jpg</image:loc>
-      <image:title>Contact Agola Polymer Morbi Gujarat India</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/about-facility.jpg</image:loc>
+      <image:title>Contact Agola Polymer Manufacturing Plant Morbi Gujarat India</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/faq.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/faq-banner.jpg</image:loc>
-      <image:title>Agola Polymer FAQs</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/faq-banner.webp</image:loc>
+      <image:title>Agola Polymer Buyer &amp; Export FAQs</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -95,7 +107,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -103,248 +115,389 @@
       <image:title>Agola Polymer Packaging Knowledge Hub</image:title>
     </image:image>
   </url>
+
+  <!-- Multilingual Export Trade Portals (International CTR & Hreflang) -->
   <url>
-    <loc>https://agolapolymer.in/products/ld-liner-roll.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://agolapolymer.in/export/ar.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/ld-liner-roll.jpg</image:loc>
-      <image:title>Agola Polymer Ld Liner Roll Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Arabic Export Portal — GCC &amp; MENA</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://agolapolymer.in/ld-liner-roll.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <loc>https://agolapolymer.in/export/es.html</loc>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Spanish Export Portal — Spain &amp; LATAM</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/fr.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer French Export Portal — Europe &amp; Francophone Africa</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/de.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer German Export Portal — DACH Market</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/tr.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Turkish Export Portal — Türkiye</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/pt.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Portuguese Export Portal — Brazil &amp; Portugal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/ru.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Russian &amp; CIS Export Portal</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/sw.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Swahili Export Portal — East Africa</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/hi.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agola Polymer Hindi Domestic &amp; Export Trade Portal — India</image:title>
+    </image:image>
+  </url>
+
+  <!-- Canonical Product Pages (13 Core Products) -->
+  <url>
+    <loc>https://agolapolymer.in/products/ld-liner-roll.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/product-ld-liner.jpg</image:loc>
+      <image:title>LD Liner Roll Manufacturer India &amp; Export - Agola Polymer</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/industrial-liner-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/industrial-liner-bag.jpg</image:loc>
-      <image:title>Agola Polymer Industrial Liner Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-industrial.jpg</image:loc>
+      <image:title>Industrial Liner Bag Supplier &amp; Exporter - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/industrial-liner-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/food-grade-liner-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/food-grade-liner-bag.jpg</image:loc>
-      <image:title>Agola Polymer Food Grade Liner Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-food-grade.jpg</image:loc>
+      <image:title>FDA Food Grade PE Liner Bags Manufacturer - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/food-grade-liner-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/custom-liner-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/custom-liner-bag.jpg</image:loc>
-      <image:title>Agola Polymer Custom Liner Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-custom.jpg</image:loc>
+      <image:title>Custom Size LLDPE Liner Bags Factory India - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/custom-liner-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/stretch-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/stretch-film.jpg</image:loc>
-      <image:title>Agola Polymer Stretch Film Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-stretch-film.jpg</image:loc>
+      <image:title>LLDPE Pallet Stretch Wrap Film Exporter - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/stretch-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/ld-shrink-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/ld-shrink-film.jpg</image:loc>
-      <image:title>Agola Polymer Ld Shrink Film Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-shrink-film.jpg</image:loc>
+      <image:title>LDPE Shrink Film Rolls Manufacturer India - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/ld-shrink-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/cling-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/cling-film.jpg</image:loc>
-      <image:title>Agola Polymer Cling Film Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-cling-film.jpg</image:loc>
+      <image:title>Non-PVC PE Food Cling Film Roll Exporter - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/cling-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/courier-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/courier-bag.jpg</image:loc>
-      <image:title>Agola Polymer Courier Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-courier-bag.jpg</image:loc>
+      <image:title>Tamper-Proof Poly Courier Bags Manufacturer - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/courier-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/garbage-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/garbage-bag.jpg</image:loc>
-      <image:title>Agola Polymer Garbage Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-garbage-bag.jpg</image:loc>
+      <image:title>Heavy-Duty Industrial Garbage Bags Factory - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/garbage-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/printed-ld-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/printed-ld-bag.jpg</image:loc>
-      <image:title>Agola Polymer Printed Ld Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-printed-bag.jpg</image:loc>
+      <image:title>Custom Printed LDPE Packaging Bags Factory - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/printed-ld-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/shopping-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/shopping-bag.jpg</image:loc>
-      <image:title>Agola Polymer Shopping Bag Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-shopping-bag.jpg</image:loc>
+      <image:title>D-Cut &amp; Loop Handle LD Shopping Bags Maker - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/shopping-bag.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/mulch-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/mulch-film.jpg</image:loc>
-      <image:title>Agola Polymer Mulch Film Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-mulch-film.jpg</image:loc>
+      <image:title>UV Silver-Black Mulch Film Manufacturer - Agola Polymer</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/mulch-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/silage-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/silage-film.jpg</image:loc>
-      <image:title>Agola Polymer Silage Film Manufacturer Morbi</image:title>
+      <image:loc>https://agolapolymer.in/assets/images/product-silage-film.jpg</image:loc>
+      <image:title>UV Agricultural Silage Film Roll Exporter - Agola Polymer</image:title>
+    </image:image>
+  </url>
+
+  <!-- Technical Blog Articles -->
+  <url>
+    <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-global-polymer-prices.jpg</image:loc>
+      <image:title>Global Polymer Prices Today — Live LLDPE, LDPE, HDPE Resin Rates</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://agolapolymer.in/silage-film.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://agolapolymer.in/blog/crude-oil-volatility-lldpe-plastic-manufacturing-impact.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
-    <lastmod>2026-11-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-crude-oil-impact.jpg</image:loc>
+      <image:title>Crude Oil Volatility &amp; LLDPE Packaging Pricing Impact</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/how-to-choose-lldpe-liner-bags.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-lldpe-liner-guide.jpg</image:loc>
+      <image:title>How to Choose LLDPE Liner Bags by Micron &amp; Load Capacity</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-liner-roll-ultimate-guide.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-ld-liner-roll-guide.jpg</image:loc>
+      <image:title>LD Liner Roll Sizing &amp; Export Packaging Buyer Guide</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-shrink-stretch-film-transit-damage.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-transit-damage.jpg</image:loc>
+      <image:title>LD Shrink Film vs Stretch Wrap to Prevent Pallet Transit Damage</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/silage-mulch-film-crop-yield-guide.html</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-silage-mulch-film.jpg</image:loc>
+      <image:title>UV Silage Film &amp; Agricultural Mulch Film Yield Guide</image:title>
+    </image:image>
   </url>
 </urlset>

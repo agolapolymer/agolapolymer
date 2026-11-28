@@ -72,6 +72,7 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 body {
@@ -118,6 +119,8 @@ img { max-width: 100%; height: auto; display: block; }
   margin: 0 auto;
   padding: 0 24px;
   width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .section-padding {
@@ -2369,15 +2372,19 @@ select.form-control {
 .blog-article-wrapper {
   background: #F8FAFC;
   padding: 60px 0 90px;
+  overflow: hidden;
+  width: 100%;
 }
 
 .blog-layout-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 330px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 330px);
   gap: 36px;
   align-items: start;
   width: 100%;
   max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
 .blog-main-content {
@@ -2572,9 +2579,10 @@ select.form-control {
   flex-direction: column;
   gap: 24px;
   min-width: 0;
-  max-width: 100%;
+  max-width: 330px;
   width: 100%;
   box-sizing: border-box;
+  overflow: hidden;
 }
 
 .sidebar-card {
@@ -2689,7 +2697,7 @@ select.form-control {
 
 @media (max-width: 1180px) {
   .blog-layout-grid {
-    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
     gap: 26px;
   }
   .blog-main-content {
@@ -2697,6 +2705,9 @@ select.form-control {
   }
   .sidebar-card {
     padding: 20px 18px;
+  }
+  .blog-sidebar {
+    max-width: 300px;
   }
 }
 
@@ -2708,6 +2719,7 @@ select.form-control {
   .blog-sidebar {
     position: static;
     top: auto;
+    max-width: 100%;
   }
   .blog-main-content {
     padding: 28px 20px;
