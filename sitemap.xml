@@ -116,6 +116,58 @@
     </image:image>
   </url>
 
+  <!-- Global Export Hub & Regional Country Corridors -->
+  <url>
+    <loc>https://agolapolymer.in/export/index.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Global LLDPE Packaging &amp; Liner Bags Exporter India — FOB Mundra</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/middle-east-uae-saudi.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>LLDPE Liner &amp; Stretch Film Exporter UAE &amp; Saudi Arabia — CEPA Ready</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/usa-uk-canada.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>US FDA LLDPE Liner Bags &amp; Stretch Film Exporter USA UK Canada</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/europe-eu.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>EU REACH Virgin LLDPE Liner Bags &amp; Stretch Film Exporter Europe</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
+      <image:title>Agricultural Silage Film &amp; LLDPE Liner Bags Exporter Africa</image:title>
+    </image:image>
+  </url>
+
   <!-- Multilingual Export Trade Portals (International CTR & Hreflang) -->
   <url>
     <loc>https://agolapolymer.in/export/ar.html</loc>
