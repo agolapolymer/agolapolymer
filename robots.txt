@@ -4,5 +4,36 @@
 User-agent: *
 Allow: /
 
+# Search & AI Discovery Bots Explicitly Welcomed
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Structured AI Summary
+# https://agolapolymer.in/llms.txt
+
 # Sitemap Location
 Sitemap: https://agolapolymer.in/sitemap.xml
