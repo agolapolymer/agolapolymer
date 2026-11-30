@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
@@ -493,6 +493,28 @@
 
   <!-- Technical Blog Articles -->
   <url>
+    <loc>https://agolapolymer.in/blog/lldpe-ldpe-liner-bags-for-pharma-chemical-in-ankleshwar.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-ankleshwar-pharma-chemical-liners.jpg</image:loc>
+      <image:title>Virgin LLDPE and LDPE Liner Bags for Pharma and Chemical in Ankleshwar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-ankleshwar-pharma-cleanroom-liner.jpg</image:loc>
+      <image:title>US FDA Virgin LLDPE Cleanroom API Drum Liner Bag in Ankleshwar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-ankleshwar-chemical-drum-liner.jpg</image:loc>
+      <image:title>Heavy-Duty 200L Chemical Drum and FIBC Octabin LLDPE Liner Bags</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/blog-ankleshwar-gidc-dispatch.jpg</image:loc>
+      <image:title>Express Dispatch of LLDPE Liner Bags to Ankleshwar GIDC</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
@@ -538,7 +560,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/blog-transit-damage.jpg</image:loc>
+      <image:loc>https://agolapolymer.in/assets/images/blog-shrink-stretch-film.jpg</image:loc>
       <image:title>LD Shrink Film vs Stretch Wrap to Prevent Pallet Transit Damage</image:title>
     </image:image>
   </url>
