@@ -1,6 +1,6 @@
 # Agola Polymer — LLDPE Liner Bags & Industrial Packaging Film Manufacturer & Exporter (India)
 
-> Agola Polymer is an ISO 9001:2015 certified manufacturer and global exporter of 100% virgin LLDPE/LDPE liner bags, industrial drum & FIBC octabin liners, US FDA food-grade poly bags, pallet stretch wrap film, LD heat shrink film, non-PVC food cling wrap, tamper-proof courier bags, and UV-stabilized 5-layer agricultural silage and mulch films based in Morbi, Gujarat, India (180 km from Mundra Seaport).
+> Agola Polymer is an ISO 9001:2015 certified manufacturer and global exporter of 100% virgin LLDPE/LDPE liner bags, industrial drum & FIBC octabin liners, US FDA food-grade poly bags, pallet stretch wrap film, LD heat shrink film, custom printed LDPE bags, and UV-stabilized 5-layer agricultural silage and mulch films based in Morbi, Gujarat, India (180 km from Mundra Seaport).
 
 ## Factory & Export Desk Profile
 - Legal Name: Agola Polymer
@@ -18,25 +18,22 @@
 - [Global Export Hub & 20-Port Transit Finder](https://agolapolymer.in/export/index.html): Sea transit times from Mundra Port to 20+ global seaports, FCL payload tables, and customs documentation guide.
 - [Live Polymer Prices Today ($/MT, EUR/MT, INR/Kg)](https://agolapolymer.in/pricing.html): Daily LLDPE, LDPE, HDPE, PP raw resin market benchmarks and factory film pricing index.
 - [Bag Weight, Micron & Yield Calculator](https://agolapolymer.in/calculator.html): Interactive tool computing single bag weight (grams), pieces per kg, gauge/mil conversions, and roll net weight.
-- [Full Product Catalog](https://agolapolymer.in/products.html): Directory of all 13 LLDPE/LDPE industrial, food-contact, retail, and agricultural lines.
+- [Full Product Catalog](https://agolapolymer.in/products.html): Directory of all 10 LLDPE/LDPE industrial, food-contact, retail, and agricultural lines.
 - [About Factory & E-E-A-T Credentials](https://agolapolymer.in/about.html): 10+ years of blown/cast film extrusion expertise in Morbi, Gujarat.
 - [Industries Served](https://agolapolymer.in/use-cases.html): Ceramic tiles, chemical drums, spice/tea/dairy food processing, pharmaceuticals, 3PL warehousing, dairy silage & horticulture.
 - [Buyer & Export FAQs](https://agolapolymer.in/faq.html): Answers on MOQ, tolerances, Incoterms, HS codes, and lead times.
 - [Direct Factory Contact & RFQ](https://agolapolymer.in/contact.html): 15-minute factory quotation desk.
 
-## Canonical Product Catalog (13 Product Lines & HS Codes)
+## Canonical Product Catalog (10 Product Lines & HS Codes)
 - [LD Liner Roll (HS 3920.10.12)](https://agolapolymer.in/products/ld-liner-roll.html): Continuous virgin LLDPE tubular rolls and flat sheeting, 20–250 microns, widths up to 3000 mm.
 - [Industrial Liner Bag (HS 3923.21.00)](https://agolapolymer.in/products/industrial-liner-bag.html): Heavy-duty drum liners (200L/55-gal), FIBC jumbo liners, and chemical octabin liners, 75–250 microns.
 - [Food Grade Liner Bag (HS 3923.21.00)](https://agolapolymer.in/products/food-grade-liner-bag.html): US FDA 21 CFR 177.1520 & IS 10146 odorless virgin liners for milk powder, spices, tea, coffee, sugar & grains.
 - [Custom Liner Bag (HS 3923.21.00)](https://agolapolymer.in/products/custom-liner-bag.html): Bespoke 6" to 80" width, gusseted/flat bottom-sealed liners from 20–250 microns (0.8–10 mil).
 - [Pallet Stretch Wrap Film (HS 3920.10.12 / 3920.10.99)](https://agolapolymer.in/products/stretch-film.html): High-tensile 12–30 micron manual & machine cast/blown stretch film up to 300% pre-stretch.
 - [LD Heat Shrink Film (HS 3920.10.19)](https://agolapolymer.in/products/ld-shrink-film.html): Biaxial LDPE heat shrink hoods and bundle film (30–200 microns) for beverage, ceramic tiles & pallet stabilization.
-- [Non-PVC PE Food Cling Film (HS 3920.10.19)](https://agolapolymer.in/products/cling-film.html): Food-safe crystal-clear anti-fog PE catering and produce wrap.
 - [5-Layer UV Silage Film (HS 3920.10.99)](https://agolapolymer.in/products/silage-film.html): Oxygen-barrier agricultural round/square bale silage wrap (25 microns, 12–18 month UV stabilized).
 - [UV Silver-Black Mulch Film (HS 3920.10.99)](https://agolapolymer.in/products/mulch-film.html): Greenhouse & field horticulture UV mulch rolls (20–50 microns) for moisture retention and weed suppression.
-- [Tamper-Proof Poly Courier Bags (HS 3923.21.00)](https://agolapolymer.in/products/courier-bag.html): Co-extruded e-commerce security mailers with permanent peel-seal flap and POD jacket.
 - [Custom Printed LDPE Bags (HS 3923.21.00)](https://agolapolymer.in/products/printed-ld-bag.html): High-definition flexographic brand-printed industrial and retail packaging bags.
-- [D-Cut & Loop Shopping Bags (HS 3923.21.00)](https://agolapolymer.in/products/shopping-bag.html): Glossy 50+ micron PWM-compliant retail carry bags.
 - [Heavy-Duty Garbage Bags (HS 3923.21.00)](https://agolapolymer.in/products/garbage-bag.html): Star-sealed leakproof institutional & biomedical trash liners.
 
 ## Regional & Multilingual Export Markets
@@ -47,6 +44,7 @@
 - Native Buyer Portals: [Arabic](https://agolapolymer.in/export/ar.html) | [Spanish](https://agolapolymer.in/export/es.html) | [French](https://agolapolymer.in/export/fr.html) | [German](https://agolapolymer.in/export/de.html) | [Turkish](https://agolapolymer.in/export/tr.html) | [Portuguese](https://agolapolymer.in/export/pt.html) | [Russian](https://agolapolymer.in/export/ru.html) | [Swahili](https://agolapolymer.in/export/sw.html) | [Hindi](https://agolapolymer.in/export/hi.html)
 
 ## Technical Market Intelligence & Guides
+- [LDPE Liner Bags for Fertilizer, Sugar, Masterbatch, Tile Adhesive & Charcoal Bags](https://agolapolymer.in/blog/ldpe-liner-bags-for-fertilizer-sugar-masterbatch-tile-adhesive-charcoal-bags.html)
 - [Virgin LLDPE & LDPE Liner Bags for Pharma & Chemical in Ankleshwar](https://agolapolymer.in/blog/lldpe-ldpe-liner-bags-for-pharma-chemical-in-ankleshwar.html)
 - [Global Polymer Prices Today](https://agolapolymer.in/blog/global-polymer-prices-today.html)
 - [Crude Oil Volatility & LLDPE Pricing Impact](https://agolapolymer.in/blog/crude-oil-volatility-lldpe-plastic-manufacturing-impact.html)

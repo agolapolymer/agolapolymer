@@ -1,8 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
-    { "source": "/cling-film.html", "destination": "/products/cling-film.html", "permanent": true },
-    { "source": "/courier-bag.html", "destination": "/products/courier-bag.html", "permanent": true },
+    { "source": "/cling-film.html", "destination": "/products.html", "permanent": true },
+    { "source": "/products/cling-film.html", "destination": "/products.html", "permanent": true },
+    { "source": "/courier-bag.html", "destination": "/products.html", "permanent": true },
+    { "source": "/products/courier-bag.html", "destination": "/products.html", "permanent": true },
     { "source": "/custom-liner-bag.html", "destination": "/products/custom-liner-bag.html", "permanent": true },
     { "source": "/food-grade-liner-bag.html", "destination": "/products/food-grade-liner-bag.html", "permanent": true },
     { "source": "/garbage-bag.html", "destination": "/products/garbage-bag.html", "permanent": true },
@@ -11,7 +13,8 @@
     { "source": "/ld-shrink-film.html", "destination": "/products/ld-shrink-film.html", "permanent": true },
     { "source": "/mulch-film.html", "destination": "/products/mulch-film.html", "permanent": true },
     { "source": "/printed-ld-bag.html", "destination": "/products/printed-ld-bag.html", "permanent": true },
-    { "source": "/shopping-bag.html", "destination": "/products/shopping-bag.html", "permanent": true },
+    { "source": "/shopping-bag.html", "destination": "/products.html", "permanent": true },
+    { "source": "/products/shopping-bag.html", "destination": "/products.html", "permanent": true },
     { "source": "/silage-film.html", "destination": "/products/silage-film.html", "permanent": true },
     { "source": "/stretch-film.html", "destination": "/products/stretch-film.html", "permanent": true }
   ]

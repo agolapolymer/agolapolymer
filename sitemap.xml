@@ -6,7 +6,7 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://agolapolymer.in/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -23,11 +23,12 @@
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer — LLDPE Liner Bags &amp; Industrial Packaging Film Manufacturer India</image:title>
+      <image:caption>ISO 9001:2015 virgin LLDPE liner bags, stretch film, heat shrink hoods, FDA food liners &amp; UV agricultural films extruded in Morbi Gujarat India for pan-India supply and FOB Mundra global export</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/pricing.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -37,7 +38,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/calculator.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -47,7 +48,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -57,7 +58,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/about.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -67,7 +68,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/use-cases.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -77,7 +78,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/contact.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -87,7 +88,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/faq.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -97,7 +98,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -107,7 +108,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -119,7 +120,7 @@
   <!-- Global Export Hub & Regional Country Corridors -->
   <url>
     <loc>https://agolapolymer.in/export/index.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -129,7 +130,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/middle-east-uae-saudi.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -139,7 +140,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/usa-uk-canada.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -149,7 +150,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/europe-eu.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -159,7 +160,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -171,7 +172,7 @@
   <!-- Multilingual Export Trade Portals (International CTR & Hreflang) -->
   <url>
     <loc>https://agolapolymer.in/export/ar.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -192,7 +193,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/es.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -213,7 +214,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/fr.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -234,7 +235,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/de.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -255,7 +256,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/tr.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -276,7 +277,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/pt.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -297,7 +298,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/ru.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -318,7 +319,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/sw.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -339,7 +340,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/hi.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -359,139 +360,155 @@
     </image:image>
   </url>
 
-  <!-- Canonical Product Pages (13 Core Products) -->
+  <!-- Canonical Product Pages (10 Core Products) -->
   <url>
     <loc>https://agolapolymer.in/products/ld-liner-roll.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-ld-liner.jpg</image:loc>
-      <image:title>LD Liner Roll Manufacturer India &amp; Export - Agola Polymer</image:title>
+      <image:title>LD Liner Roll &amp; Continuous LLDPE Tubing Rolls Manufacturer India &amp; Export - Agola Polymer</image:title>
+      <image:caption>Virgin LDPE &amp; LLDPE continuous liner tubing and wide sheet rolls (20-250 micron, up to 3000mm width, HS 3920.10.12) manufactured in Morbi Gujarat India</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/industrial-liner-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-industrial.jpg</image:loc>
-      <image:title>Industrial Liner Bag Supplier &amp; Exporter - Agola Polymer</image:title>
+      <image:title>Heavy-Duty Industrial Liner Bags, 200L Chemical Drum &amp; FIBC Jumbo Liners - Agola Polymer</image:title>
+      <image:caption>Heavy-gauge 75-250 micron LLDPE/LDPE drum liners, FIBC octabin liners, and PP woven sack inner liners (HS 3923.21.00) for domestic chemicals and global exports</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/food-grade-liner-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-food-grade.jpg</image:loc>
-      <image:title>FDA Food Grade PE Liner Bags Manufacturer - Agola Polymer</image:title>
+      <image:title>US FDA &amp; IS 10146 Virgin Food-Grade PE Liner Bags Manufacturer - Agola Polymer</image:title>
+      <image:caption>Cleanroom virgin US FDA 21 CFR 177.1520 &amp; IS 10146 food-contact LDPE liner bags for sugar sacks, dairy milk powder, spices, tea &amp; edible grains (HS 3923.21.00)</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/custom-liner-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-custom.jpg</image:loc>
-      <image:title>Custom Size LLDPE Liner Bags Factory India - Agola Polymer</image:title>
+      <image:title>Custom Size &amp; Gusseted LLDPE Liner Bags OEM Factory India - Agola Polymer</image:title>
+      <image:caption>Bespoke 6 to 80 inch width flat and side-gusseted virgin LLDPE poly liner bags (20-250 micron, HS 3923.21.00) custom manufactured in Morbi Gujarat</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/stretch-film.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-stretch-film.jpg</image:loc>
-      <image:title>LLDPE Pallet Stretch Wrap Film Exporter - Agola Polymer</image:title>
+      <image:title>LLDPE Pallet Stretch Wrap Film Manual &amp; Machine Rolls Exporter - Agola Polymer</image:title>
+      <image:caption>5-layer high-tensile LLDPE pallet stretch wrap rolls (12-30 micron, 300% pre-stretch, one-side cling, HS 3920.10.99) for warehouse and export container stability</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/ld-shrink-film.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-shrink-film.jpg</image:loc>
-      <image:title>LDPE Shrink Film Rolls Manufacturer India - Agola Polymer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/products/cling-film.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/product-cling-film.jpg</image:loc>
-      <image:title>Non-PVC PE Food Cling Film Roll Exporter - Agola Polymer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/products/courier-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/product-courier-bag.jpg</image:loc>
-      <image:title>Tamper-Proof Poly Courier Bags Manufacturer - Agola Polymer</image:title>
+      <image:title>LDPE Heat Shrink Film Rolls &amp; Pallet Shrink Hoods Manufacturer India - Agola Polymer</image:title>
+      <image:caption>Biaxial LDPE heat shrink film rolls and pallet shrink hoods (30-200 micron, HS 3920.10.19) for beverage packs, ceramic tiles &amp; heavy machinery transport</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/garbage-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-garbage-bag.jpg</image:loc>
-      <image:title>Heavy-Duty Industrial Garbage Bags Factory - Agola Polymer</image:title>
+      <image:title>Heavy-Duty Star-Sealed Industrial &amp; Biomedical Garbage Bags Factory - Agola Polymer</image:title>
+      <image:caption>Leakproof star-sealed heavy-duty virgin/semi-virgin LLDPE garbage bags and hospital biomedical trash liners on rolls &amp; flat packs (HS 3923.21.00)</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/printed-ld-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-printed-bag.jpg</image:loc>
-      <image:title>Custom Printed LDPE Packaging Bags Factory - Agola Polymer</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://agolapolymer.in/products/shopping-bag.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/product-shopping-bag.jpg</image:loc>
-      <image:title>D-Cut &amp; Loop Handle LD Shopping Bags Maker - Agola Polymer</image:title>
+      <image:title>8-Color Flexo Custom Printed LDPE Packaging Bags Factory - Agola Polymer</image:title>
+      <image:caption>Corona-treated up to 8-color custom printed LDPE &amp; LLDPE packaging bags with brand logos, barcodes &amp; PWM/EPR compliance declarations (HS 3923.21.00)</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/mulch-film.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-mulch-film.jpg</image:loc>
-      <image:title>UV Silver-Black Mulch Film Manufacturer - Agola Polymer</image:title>
+      <image:title>UV Silver-Black Agricultural Mulch Film Rolls Manufacturer - Agola Polymer</image:title>
+      <image:caption>UV-stabilized silver-black &amp; black-white co-extruded agricultural mulch films (20-50 micron, HS 3920.10.99) for weed suppression and moisture retention</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/products/silage-film.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
       <image:loc>https://agolapolymer.in/assets/images/product-silage-film.jpg</image:loc>
-      <image:title>UV Agricultural Silage Film Roll Exporter - Agola Polymer</image:title>
+      <image:title>5-Layer UV Agricultural Silage Bale Wrap Film 25 Micron Exporter - Agola Polymer</image:title>
+      <image:caption>Airtight 5-layer UV-stabilized 25-micron LLDPE silage wrap film (HS 3920.10.99) for dairy green fodder round bale fermentation and global export</image:caption>
     </image:image>
   </url>
 
   <!-- Technical Blog Articles -->
+  <url>
+    <loc>https://agolapolymer.in/blog/ldpe-liner-bags-for-fertilizer-sugar-masterbatch-tile-adhesive-charcoal-bags.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/ldpe-inner-liner-bags-fertilizer-sugar-masterbatch-tile-adhesive-charcoal-bag.jpg</image:loc>
+      <image:title>LDPE Inner Liner Bags for Fertilizer, Sugar, Masterbatch, Tile Adhesive and Charcoal Bags</image:title>
+      <image:caption>Five bulk sacks (fertilizer bag, sugar bag, masterbatch bag, tile adhesive bag, charcoal bag) fitted with clear virgin LDPE inner liner bags</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/ldpe-liner-bag-for-fertilizer-urea-npk-pp-woven-bag.jpg</image:loc>
+      <image:title>LDPE Liner Bag for Fertilizer, Urea and NPK PP Woven Bag</image:title>
+      <image:caption>Moisture-proof LDPE inner liner bag inside a 50kg PP woven fertilizer bag preventing urea and NPK caking</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/food-grade-ldpe-inner-liner-bag-for-50kg-sugar-bag.jpg</image:loc>
+      <image:title>Food-Grade Virgin LDPE Inner Liner Bag for 50kg Sugar Bag</image:title>
+      <image:caption>Crystal-clear US FDA virgin food-grade LDPE inner poly liner bag inside a 50kg white crystal sugar sack</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/ldpe-lldpe-liner-bag-for-25kg-masterbatch-polymer-granules-bag.jpg</image:loc>
+      <image:title>LDPE and LLDPE Liner Bag for 25kg Masterbatch Polymer Granules Bag</image:title>
+      <image:caption>High-dart puncture-resistant LLDPE/LDPE inner liner bag inside 25kg masterbatch polymer pellet bags</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/waterproof-ldpe-inner-liner-bag-for-tile-adhesive-putty-bag.jpg</image:loc>
+      <image:title>Waterproof LDPE Inner Liner Bag for Tile Adhesive and Putty Bag</image:title>
+      <image:caption>Moisture-barrier clear LDPE inner poly liner inside a 25kg kraft tile adhesive powder bag</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/heavy-duty-ldpe-inner-liner-bag-for-charcoal-briquette-bag.jpg</image:loc>
+      <image:title>Heavy-Duty LDPE Inner Liner Bag for Charcoal and Briquette Bag</image:title>
+      <image:caption>Heavy-gauge moisture and soot-proof LDPE inner liner bag inside a bulk charcoal briquette export sack</image:caption>
+    </image:image>
+  </url>
   <url>
     <loc>https://agolapolymer.in/blog/lldpe-ldpe-liner-bags-for-pharma-chemical-in-ankleshwar.html</loc>
     <lastmod>2026-11-30</lastmod>
@@ -516,7 +533,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -526,7 +543,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/crude-oil-volatility-lldpe-plastic-manufacturing-impact.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -536,7 +553,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/how-to-choose-lldpe-liner-bags.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -546,7 +563,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-liner-roll-ultimate-guide.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -556,7 +573,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-shrink-stretch-film-transit-damage.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -566,7 +583,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/silage-mulch-film-crop-yield-guide.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>

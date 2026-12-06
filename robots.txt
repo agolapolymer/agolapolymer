@@ -4,16 +4,51 @@
 User-agent: *
 Allow: /
 
-# Search & AI Discovery Bots Explicitly Welcomed
+# Major Search Engines & Image Crawlers (Global + Regional)
 User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+User-agent: msnbot
+Allow: /
+
 User-agent: Yandex
 Allow: /
 
+User-agent: YandexImages
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Social & B2B Preview Crawlers
+User-agent: Pinterestbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# AI Discovery & Answer Engines
 User-agent: GPTBot
 Allow: /
 
@@ -35,5 +70,6 @@ Allow: /
 # Structured AI Summary
 # https://agolapolymer.in/llms.txt
 
-# Sitemap Location
+# Sitemaps (Pages & Dedicated Image Index)
 Sitemap: https://agolapolymer.in/sitemap.xml
+Sitemap: https://agolapolymer.in/image-sitemap.xml
