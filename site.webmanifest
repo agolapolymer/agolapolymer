@@ -1,0 +1,28 @@
+{
+  "name": "Agola Polymer | LLDPE Liner Bags & Industrial Packaging Film",
+  "short_name": "Agola Polymer",
+  "description": "ISO 9001:2015 manufacturer & global exporter of 100% virgin LLDPE liner bags, stretch film, shrink film & UV agricultural films in Morbi, Gujarat, India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b192c",
+  "theme_color": "#0b192c",
+  "icons": [
+    {
+      "src": "/assets/images/favicon-48x48.png?v=2",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/apple-touch-icon.png?v=2",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/favicon-192x192.png?v=2",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

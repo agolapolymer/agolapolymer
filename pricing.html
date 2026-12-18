@@ -1184,6 +1184,7 @@
         <li><a href="index.html" class="nav-link">Home</a></li>
         <li><a href="about.html" class="nav-link">About Us</a></li>
         <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="export/index.html" class="nav-link">Export</a></li>
         <li><a href="pricing.html" class="nav-link active">Live Rates</a></li>
         <li><a href="calculator.html" class="nav-link">Calculator</a></li>
         <li><a href="use-cases.html" class="nav-link">Use Cases</a></li>
@@ -1267,10 +1268,10 @@
     <div class="market-status-bar">
       <div class="market-status-badge">
         <span class="pulse-dot"></span>
-        <span class="status-live-text">LIVE MARKET SESSION ACTIVE</span>
+        <span class="status-live-text">FACTORY RATE CARD &amp; LIVE FOREX</span>
       </div>
       <div class="market-time-badge" id="live_calendar_timestamp">
-        Last Updated: Today • Live IST
+        Factory Reference Sheet • Forex Synced
       </div>
       <button class="market-refresh-btn" id="btn_refresh_rates" onclick="manualRefreshRates()" title="Sync real-time forex and spot polymer benchmarks">
         <svg class="refresh-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1278,10 +1279,10 @@
           <polyline points="1 20 1 14 7 14"></polyline>
           <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
         </svg>
-        <span id="refresh_btn_text">Sync Live Rates</span>
+        <span id="refresh_btn_text">Refresh Forex Rates</span>
       </button>
       <div class="market-frequency-badge">
-        Auto-Updated Daily &bull; Forex &amp; Crude Oil Parity
+        Ex-Works Morbi Reference &bull; Live USD/EUR/GBP Forex
       </div>
     </div>
 
@@ -1729,7 +1730,7 @@
 <section class="polymer-market-guide-section">
   <div class="container">
     <div style="text-align:center; max-width:840px; margin:0 auto 36px;">
-      <span style="font-size:0.76rem; font-weight:800; color:#FFFFFF; background:#000000; padding:4px 14px; border-radius:9999px; letter-spacing:0.06em; text-transform:uppercase;">GLOBAL MARKET INTELLIGENCE &bull; ICIS &amp; PLATTS BENCHMARKS</span>
+      <span style="font-size:0.76rem; font-weight:800; color:#FFFFFF; background:#000000; padding:4px 14px; border-radius:9999px; letter-spacing:0.06em; text-transform:uppercase;">EX-WORKS MORBI &amp; EXPORT PRICING REFERENCE</span>
       <h2 style="font-size: clamp(1.8rem, 3.2vw, 2.4rem); font-weight:800; color:#0A0A0C; margin:12px 0 8px; letter-spacing:-0.02em;">Global Polymer Market Price Index &amp; Resin Directory</h2>
       <p style="color:#71717A; font-size:0.94rem; line-height:1.6;">Comprehensive daily benchmark indices, international polymer spot rates, petrochemical feedstock trends, and factory-direct export terms from Morbi, Gujarat, India.</p>
     </div>
@@ -1747,10 +1748,10 @@
           <li><strong>Global polymer market price:</strong> Daily index correlating with Brent crude &amp; naphtha cracking.</li>
           <li><strong>Daily polymer rates live:</strong> Instant multi-currency parity in INR (&#8377;), USD ($), EUR (&euro;).</li>
           <li><strong>Plastic raw material price index:</strong> Ex-works Gujarat refinery circular benchmarks.</li>
-          <li><strong>ICIS polymer pricing live:</strong> Verified spot pricing indicators for Asian &amp; Middle East trade.</li>
-          <li><strong>Platts polymer index live:</strong> Global trading session tracking for commodity resins.</li>
-          <li><strong>Polymer futures price live:</strong> Continuous derivative and futures market sentiment.</li>
-          <li><strong>Polymer price ticker today:</strong> Real-time market moving screen with active sessions.</li>
+          <li><strong>Asian &amp; GCC Reference Parity:</strong> Export costing linked to Western India &amp; Middle East container freight.</li>
+          <li><strong>Global Resin Cost Structure:</strong> Track how upstream monomer shifts impact finished LLDPE &amp; LDPE film pricing.</li>
+          <li><strong>Forward Contract Options:</strong> Fixed-conversion rate locking available for 20ft &amp; 40ft container buyers.</li>
+          <li><strong>Multi-Currency Converter:</strong> Instant INR, USD, EUR, GBP, and AED calculation for export buyers.</li>
         </ul>
       </div>
 
@@ -2072,11 +2073,11 @@
 
     // Update in Hero Forex Badge
     const heroTime = document.getElementById('update_timestamp');
-    if (heroTime) heroTime.innerText = `Forex & Market: Live (${timeString})`;
+    if (heroTime) heroTime.innerText = `Live Exchange Sync (${timeString})`;
 
     // Update in Market Status Bar above benchmarks
     const calElem = document.getElementById('live_calendar_timestamp');
-    if (calElem) calElem.innerText = `Last Updated: Today, ${fullDateString} • ${timeString}`;
+    if (calElem) calElem.innerText = `Reference Date: ${fullDateString} • Forex Synced ${timeString}`;
   }
 
   // Mapping of finished products to polymer resin benchmarks for live trend badges
@@ -2587,7 +2588,7 @@
     if (txt) txt.innerText = 'Rates Synced ✓';
     if (btn) btn.classList.remove('spinning');
     setTimeout(() => {
-      if (txt) txt.innerText = 'Sync Live Rates';
+      if (txt) txt.innerText = 'Refresh Forex Rates';
     }, 2200);
   }
 

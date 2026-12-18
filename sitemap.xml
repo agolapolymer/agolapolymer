@@ -6,11 +6,30 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://agolapolymer.in/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -20,7 +39,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer — LLDPE Liner Bags &amp; Industrial Packaging Film Manufacturer India</image:title>
       <image:caption>ISO 9001:2015 virgin LLDPE liner bags, stretch film, heat shrink hoods, FDA food liners &amp; UV agricultural films extruded in Morbi Gujarat India for pan-India supply and FOB Mundra global export</image:caption>
@@ -28,7 +47,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/pricing.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -38,7 +57,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/calculator.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -48,7 +67,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -58,27 +77,27 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/about.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/about-hero-banner.jpg</image:loc>
+      <image:loc>https://agolapolymer.in/assets/images/about-facility.jpg</image:loc>
       <image:title>About Agola Polymer Morbi Gujarat India</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/use-cases.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/use-cases-banner.jpg</image:loc>
+      <image:loc>https://agolapolymer.in/assets/images/industry-ceramic.jpg</image:loc>
       <image:title>Industrial Packaging Use Cases &amp; Sector Applications</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/contact.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -88,7 +107,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/faq.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -98,7 +117,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -106,64 +125,204 @@
       <image:title>Agola Polymer Technical Blog &amp; Market Insights</image:title>
     </image:image>
   </url>
-  <url>
-    <loc>https://agolapolymer.in/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.90</priority>
-    <image:image>
-      <image:loc>https://agolapolymer.in/assets/images/blog-banner.jpg</image:loc>
-      <image:title>Agola Polymer Packaging Knowledge Hub</image:title>
-    </image:image>
-  </url>
 
   <!-- Global Export Hub & Regional Country Corridors -->
   <url>
     <loc>https://agolapolymer.in/export/index.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
-    <image:image>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Global LLDPE Packaging &amp; Liner Bags Exporter India — FOB Mundra</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/middle-east-uae-saudi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <image:image>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>LLDPE Liner &amp; Stretch Film Exporter UAE &amp; Saudi Arabia — CEPA Ready</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/usa-uk-canada.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <image:image>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>US FDA LLDPE Liner Bags &amp; Stretch Film Exporter USA UK Canada</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/europe-eu.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <image:image>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>EU REACH Virgin LLDPE Liner Bags &amp; Stretch Film Exporter Europe</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
-    <image:image>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://agolapolymer.in/export/de.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://agolapolymer.in/export/tr.html"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agolapolymer.in/export/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agricultural Silage Film &amp; LLDPE Liner Bags Exporter Africa</image:title>
     </image:image>
@@ -172,11 +331,30 @@
   <!-- Multilingual Export Trade Portals (International CTR & Hreflang) -->
   <url>
     <loc>https://agolapolymer.in/export/ar.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -186,18 +364,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Arabic Export Portal — GCC &amp; MENA</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/es.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -207,18 +404,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Spanish Export Portal — Spain &amp; LATAM</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/fr.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -228,18 +444,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer French Export Portal — Europe &amp; Francophone Africa</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/de.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -249,18 +484,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer German Export Portal — DACH Market</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/tr.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -270,18 +524,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Turkish Export Portal — Türkiye</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/pt.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -291,18 +564,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Portuguese Export Portal — Brazil &amp; Portugal</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/ru.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -312,18 +604,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Russian &amp; CIS Export Portal</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/sw.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -333,18 +644,37 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Swahili Export Portal — East Africa</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://agolapolymer.in/export/hi.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://agolapolymer.in/"/>
+    <xhtml:link rel="alternate" hreflang="en-SG" href="https://agolapolymer.in/export/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AE" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-SA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-OM" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-QA" href="https://agolapolymer.in/export/middle-east-uae-saudi.html"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://agolapolymer.in/export/usa-uk-canada.html"/>
+    <xhtml:link rel="alternate" hreflang="en-DE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NL" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-BE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IT" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://agolapolymer.in/export/europe-eu.html"/>
+    <xhtml:link rel="alternate" hreflang="en-KE" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-NG" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
+    <xhtml:link rel="alternate" hreflang="en-TZ" href="https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://agolapolymer.in/export/ar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://agolapolymer.in/export/es.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://agolapolymer.in/export/fr.html"/>
@@ -354,7 +684,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://agolapolymer.in/export/ru.html"/>
     <xhtml:link rel="alternate" hreflang="sw" href="https://agolapolymer.in/export/sw.html"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://agolapolymer.in/export/hi.html"/>
-    <image:image>
+<image:image>
       <image:loc>https://agolapolymer.in/assets/images/hero-banner.jpg</image:loc>
       <image:title>Agola Polymer Hindi Domestic &amp; Export Trade Portal — India</image:title>
     </image:image>
@@ -363,7 +693,7 @@
   <!-- Canonical Product Pages (10 Core Products) -->
   <url>
     <loc>https://agolapolymer.in/products/ld-liner-roll.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -374,7 +704,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/industrial-liner-bag.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -385,7 +715,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/food-grade-liner-bag.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -396,7 +726,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/custom-liner-bag.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -407,7 +737,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/stretch-film.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -418,7 +748,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/ld-shrink-film.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -429,7 +759,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/garbage-bag.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -440,7 +770,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/printed-ld-bag.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -451,7 +781,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/mulch-film.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -462,7 +792,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/silage-film.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -475,7 +805,7 @@
   <!-- Technical Blog Articles -->
   <url>
     <loc>https://agolapolymer.in/blog/ldpe-liner-bags-for-fertilizer-sugar-masterbatch-tile-adhesive-charcoal-bags.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -511,7 +841,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/lldpe-ldpe-liner-bags-for-pharma-chemical-in-ankleshwar.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -533,7 +863,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -543,7 +873,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/crude-oil-volatility-lldpe-plastic-manufacturing-impact.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -553,7 +883,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/how-to-choose-lldpe-liner-bags.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -563,7 +893,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-liner-roll-ultimate-guide.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -573,7 +903,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-shrink-stretch-film-transit-damage.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -583,7 +913,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/silage-mulch-film-crop-yield-guide.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
