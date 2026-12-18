@@ -398,7 +398,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 .nav-links {
   display: flex;
-  gap: 12px;
+  gap: 6px;
   align-items: center;
   list-style: none;
 }
@@ -410,12 +410,13 @@ img { max-width: 100%; height: auto; display: block; }
 /* Standard navigation links (excluding CTA button) */
 .nav-links a:not(.nav-cta) {
   font-family: 'Outfit', sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.89rem;
   font-weight: 600;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.015em;
   color: #FFFFFF;
   position: relative;
-  padding: 8px 14px;
+  padding: 7px 11px;
+  white-space: nowrap;
   border-radius: 9999px;
   display: inline-block;
   text-shadow: none !important; /* Pure clean 2D flat typography - NO 3D blur */
@@ -2773,6 +2774,13 @@ select.form-control {
 }
 .breadcrumb-nav .current {
   color: #FFFFFF;
+  font-weight: 600;
+}
+.blog-detail-hero .breadcrumb-nav .separator {
+  color: #94A3B8;
+}
+.blog-detail-hero .breadcrumb-nav .current {
+  color: #0F172A;
   font-weight: 600;
 }
 
