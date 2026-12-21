@@ -1039,9 +1039,21 @@
       }
       .rates-table-wrap {
         overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
       }
       .rates-table {
         min-width: 680px;
+      }
+      .mobile-table-hint {
+        display: block !important;
+      }
+    }
+
+    @media (min-width: 769px) {
+      .floating-whatsapp {
+        left: 24px;
+        right: auto;
+        bottom: 22px;
       }
     }
 
@@ -1215,10 +1227,10 @@
     <div class="hero-forex-wrap">
       <div class="live-forex-badge">
         <div class="forex-pair">
-          USD / INR: <span id="rate_usd_disp">₹86.85</span>
+          USD / INR: <span id="rate_usd_disp">₹92.32</span>
         </div>
         <div class="forex-pair">
-          EUR / INR: <span id="rate_eur_disp">₹94.40</span>
+          EUR / INR: <span id="rate_eur_disp">₹98.68</span>
         </div>
         <div class="forex-live-status">
           <span class="pulse-dot"></span>
@@ -1229,33 +1241,33 @@
   </div>
 </section>
 
-<!-- PRICE UPDATED MOVING SCREEN (Directly below Hero Banner) -->
+<!-- LIVE POLYMER & RESIN INDEX BAR -->
 <div class="moving-screen-wrap" id="liveTickerBar">
   <div class="moving-screen-track" id="tickerTrack">
-    <div class="ticker-item"><span class="pulse-dot"></span> <span class="t-badge">PRICE UPDATED MOVING SCREEN</span></div>
-    <div class="ticker-item"><span class="t-label">USD / INR:</span> <span class="t-val" id="tick_usd">₹86.85</span> <span class="t-up">▲ Live Market</span></div>
-    <div class="ticker-item"><span class="t-label">EUR / INR:</span> <span class="t-val" id="tick_eur">₹94.40</span> <span class="t-up">▲ Live Market</span></div>
-    <div class="ticker-item"><span class="t-label">LLDPE Benchmark:</span> <span class="t-val" id="tick_lldpe">₹140.80 / kg</span> <span class="t-up" id="tick_lldpe_trend">▲ +0.57%</span></div>
-    <div class="ticker-item"><span class="t-label">LDPE Film Grade:</span> <span class="t-val" id="tick_ldpe">₹170.80 / kg</span> <span class="t-down" id="tick_ldpe_trend">▼ -0.70%</span></div>
-    <div class="ticker-item"><span class="t-label">HDPE Film Grade:</span> <span class="t-val" id="tick_hdpe">₹114.60 / kg</span> <span class="t-up" id="tick_hdpe_trend">▲ +0.53%</span></div>
-    <div class="ticker-item"><span class="t-label">PP Raffia Benchmark:</span> <span class="t-val" id="tick_pp">₹108.90 / kg</span> <span class="t-down" id="tick_pp_trend">▼ -1.00%</span></div>
-    <div class="ticker-item"><span class="t-label">GBP / INR:</span> <span class="t-val" id="tick_gbp">₹109.80</span> <span class="t-neutral">● Steady</span></div>
-    <div class="ticker-item"><span class="t-label">AED / INR:</span> <span class="t-val" id="tick_aed">₹23.65</span> <span class="t-up">▲ Active</span></div>
-    <div class="ticker-item"><span class="t-label">Crude Oil (Brent):</span> <span class="t-val">$74.40 / bbl</span> <span class="t-neutral">● Stable</span></div>
+    <div class="ticker-item"><span class="pulse-dot"></span> <span class="t-badge">LIVE POLYMER &amp; RESIN INDEX</span></div>
+    <div class="ticker-item"><span class="t-label">USD / INR:</span> <span class="t-val" id="tick_usd">₹92.32</span> <span class="t-up">▲ Live Market</span></div>
+    <div class="ticker-item"><span class="t-label">EUR / INR:</span> <span class="t-val" id="tick_eur">₹98.68</span> <span class="t-up">▲ Live Market</span></div>
+    <div class="ticker-item"><span class="t-label">LLDPE Benchmark:</span> <span class="t-val" id="tick_lldpe">₹112.60 / kg</span> <span class="t-up" id="tick_lldpe_trend">▲ +0.53%</span></div>
+    <div class="ticker-item"><span class="t-label">LDPE Film Grade:</span> <span class="t-val" id="tick_ldpe">₹121.20 / kg</span> <span class="t-down" id="tick_ldpe_trend">▼ -0.66%</span></div>
+    <div class="ticker-item"><span class="t-label">HDPE Film Grade:</span> <span class="t-val" id="tick_hdpe">₹105.00 / kg</span> <span class="t-up" id="tick_hdpe_trend">▲ +0.48%</span></div>
+    <div class="ticker-item"><span class="t-label">PP Raffia Benchmark:</span> <span class="t-val" id="tick_pp">₹101.40 / kg</span> <span class="t-down" id="tick_pp_trend">▼ -0.59%</span></div>
+    <div class="ticker-item"><span class="t-label">GBP / INR:</span> <span class="t-val" id="tick_gbp">₹118.05</span> <span class="t-neutral">● Steady</span></div>
+    <div class="ticker-item"><span class="t-label">AED / INR:</span> <span class="t-val" id="tick_aed">₹25.15</span> <span class="t-up">▲ Active</span></div>
+    <div class="ticker-item"><span class="t-label">Crude Oil (Brent):</span> <span class="t-val">$90.55 / bbl</span> <span class="t-neutral">● Market</span></div>
     <div class="ticker-item"><span class="t-label">Dispatch Port:</span> <span class="t-val">Mundra Port (180 km from Morbi)</span> <span class="t-badge">FOB / CIF</span></div>
     <div class="ticker-item"><span class="t-label">Factory Location:</span> <span class="t-val">Morbi, Gujarat, India</span></div>
 
     <!-- Duplicated for smooth infinite marquee -->
-    <div class="ticker-item"><span class="pulse-dot"></span> <span class="t-badge">PRICE UPDATED MOVING SCREEN</span></div>
-    <div class="ticker-item"><span class="t-label">USD / INR:</span> <span class="t-val" id="tick_usd_2">₹86.85</span> <span class="t-up">▲ Live Market</span></div>
-    <div class="ticker-item"><span class="t-label">EUR / INR:</span> <span class="t-val" id="tick_eur_2">₹94.40</span> <span class="t-up">▲ Live Market</span></div>
-    <div class="ticker-item"><span class="t-label">LLDPE Benchmark:</span> <span class="t-val" id="tick_lldpe_2">₹140.80 / kg</span> <span class="t-up" id="tick_lldpe_trend_2">▲ +0.57%</span></div>
-    <div class="ticker-item"><span class="t-label">LDPE Film Grade:</span> <span class="t-val" id="tick_ldpe_2">₹170.80 / kg</span> <span class="t-down" id="tick_ldpe_trend_2">▼ -0.70%</span></div>
-    <div class="ticker-item"><span class="t-label">HDPE Film Grade:</span> <span class="t-val" id="tick_hdpe_2">₹114.60 / kg</span> <span class="t-up" id="tick_hdpe_trend_2">▲ +0.53%</span></div>
-    <div class="ticker-item"><span class="t-label">PP Raffia Benchmark:</span> <span class="t-val" id="tick_pp_2">₹108.90 / kg</span> <span class="t-down" id="tick_pp_trend_2">▼ -1.00%</span></div>
-    <div class="ticker-item"><span class="t-label">GBP / INR:</span> <span class="t-val" id="tick_gbp_2">₹109.80</span> <span class="t-neutral">● Steady</span></div>
-    <div class="ticker-item"><span class="t-label">AED / INR:</span> <span class="t-val" id="tick_aed_2">₹23.65</span> <span class="t-up">▲ Active</span></div>
-    <div class="ticker-item"><span class="t-label">Crude Oil (Brent):</span> <span class="t-val">$74.40 / bbl</span> <span class="t-neutral">● Stable</span></div>
+    <div class="ticker-item"><span class="pulse-dot"></span> <span class="t-badge">LIVE POLYMER &amp; RESIN INDEX</span></div>
+    <div class="ticker-item"><span class="t-label">USD / INR:</span> <span class="t-val" id="tick_usd_2">₹92.32</span> <span class="t-up">▲ Live Market</span></div>
+    <div class="ticker-item"><span class="t-label">EUR / INR:</span> <span class="t-val" id="tick_eur_2">₹98.68</span> <span class="t-up">▲ Live Market</span></div>
+    <div class="ticker-item"><span class="t-label">LLDPE Benchmark:</span> <span class="t-val" id="tick_lldpe_2">₹112.60 / kg</span> <span class="t-up" id="tick_lldpe_trend_2">▲ +0.53%</span></div>
+    <div class="ticker-item"><span class="t-label">LDPE Film Grade:</span> <span class="t-val" id="tick_ldpe_2">₹121.20 / kg</span> <span class="t-down" id="tick_ldpe_trend_2">▼ -0.66%</span></div>
+    <div class="ticker-item"><span class="t-label">HDPE Film Grade:</span> <span class="t-val" id="tick_hdpe_2">₹105.00 / kg</span> <span class="t-up" id="tick_hdpe_trend_2">▲ +0.48%</span></div>
+    <div class="ticker-item"><span class="t-label">PP Raffia Benchmark:</span> <span class="t-val" id="tick_pp_2">₹101.40 / kg</span> <span class="t-down" id="tick_pp_trend_2">▼ -0.59%</span></div>
+    <div class="ticker-item"><span class="t-label">GBP / INR:</span> <span class="t-val" id="tick_gbp_2">₹118.05</span> <span class="t-neutral">● Steady</span></div>
+    <div class="ticker-item"><span class="t-label">AED / INR:</span> <span class="t-val" id="tick_aed_2">₹25.15</span> <span class="t-up">▲ Active</span></div>
+    <div class="ticker-item"><span class="t-label">Crude Oil (Brent):</span> <span class="t-val">$90.55 / bbl</span> <span class="t-neutral">● Market</span></div>
     <div class="ticker-item"><span class="t-label">Dispatch Port:</span> <span class="t-val">Mundra Port (180 km from Morbi)</span> <span class="t-badge">FOB / CIF</span></div>
     <div class="ticker-item"><span class="t-label">Factory Location:</span> <span class="t-val">Morbi, Gujarat, India</span></div>
   </div>
@@ -1293,66 +1305,66 @@
       <!-- Benchmark 1: LLDPE -->
       <div class="benchmark-card">
         <div class="bench-name">LLDPE Film Grade (Virgin)</div>
-        <div class="bench-price" id="bench_lldpe">₹140.80</div>
+        <div class="bench-price" id="bench_lldpe">₹112.60</div>
         <div class="bench-unit" id="bench_lldpe_unit">Per Kilogram (ex-works)</div>
         <div class="bench-meta">
           <span>Prime Grade (JF19010)</span>
-          <span class="bench-trend trend-up" id="bench_lldpe_trend">▲ +₹0.80 (+0.57%)</span>
+          <span class="bench-trend trend-up" id="bench_lldpe_trend">▲ +₹0.60 (+0.53%)</span>
         </div>
       </div>
 
       <!-- Benchmark 2: LDPE -->
       <div class="benchmark-card">
         <div class="bench-name">LDPE Heavy Duty Extrusion</div>
-        <div class="bench-price" id="bench_ldpe">₹170.80</div>
+        <div class="bench-price" id="bench_ldpe">₹121.20</div>
         <div class="bench-unit" id="bench_ldpe_unit">Per Kilogram (ex-works)</div>
         <div class="bench-meta">
           <span>Prime Grade (2427K / 24FS040)</span>
-          <span class="bench-trend trend-down" id="bench_ldpe_trend">▼ -₹1.20 (-0.70%)</span>
+          <span class="bench-trend trend-down" id="bench_ldpe_trend">▼ -₹0.80 (-0.66%)</span>
         </div>
       </div>
 
       <!-- Benchmark 3: HDPE -->
       <div class="benchmark-card">
         <div class="bench-name">HDPE Film &amp; Blow Grade</div>
-        <div class="bench-price" id="bench_hdpe">₹114.60</div>
+        <div class="bench-price" id="bench_hdpe">₹105.00</div>
         <div class="bench-unit" id="bench_hdpe_unit">Per Kilogram (ex-works)</div>
         <div class="bench-meta">
           <span>Prime Grade (F46003 / B56003)</span>
-          <span class="bench-trend trend-up" id="bench_hdpe_trend">▲ +₹0.60 (+0.53%)</span>
+          <span class="bench-trend trend-up" id="bench_hdpe_trend">▲ +₹0.50 (+0.48%)</span>
         </div>
       </div>
 
       <!-- Benchmark 4: PP -->
       <div class="benchmark-card">
         <div class="bench-name">PP Raffia &amp; Homopolymer</div>
-        <div class="bench-price" id="bench_pp">₹108.90</div>
+        <div class="bench-price" id="bench_pp">₹101.40</div>
         <div class="bench-unit" id="bench_pp_unit">Per Kilogram (ex-works)</div>
         <div class="bench-meta">
           <span>Prime Grade (H030SG / H110FG)</span>
-          <span class="bench-trend trend-down" id="bench_pp_trend">▼ -₹1.10 (-1.00%)</span>
+          <span class="bench-trend trend-down" id="bench_pp_trend">▼ -₹0.60 (-0.59%)</span>
         </div>
       </div>
 
       <!-- Benchmark 5: mLLDPE -->
       <div class="benchmark-card">
         <div class="bench-name">Metallocene mLLDPE Resin</div>
-        <div class="bench-price" id="bench_mlldpe">₹116.90</div>
+        <div class="bench-price" id="bench_mlldpe">₹125.80</div>
         <div class="bench-unit" id="bench_mlldpe_unit">Per Kilogram (ex-works)</div>
         <div class="bench-meta">
           <span>High Dart Impact</span>
-          <span class="bench-trend trend-up" id="bench_mlldpe_trend">▲ +₹0.90 (+0.78%)</span>
+          <span class="bench-trend trend-up" id="bench_mlldpe_trend">▲ +₹0.80 (+0.64%)</span>
         </div>
       </div>
 
       <!-- Benchmark 6: Cast Stretch Resin -->
       <div class="benchmark-card">
         <div class="bench-name">Cast Stretch Grade LLDPE</div>
-        <div class="bench-price" id="bench_stretch_resin">₹102.20</div>
+        <div class="bench-price" id="bench_stretch_resin">₹113.60</div>
         <div class="bench-unit" id="bench_stretch_resin_unit">Per Kilogram (ex-works)</div>
         <div class="bench-meta">
           <span>Cast 300% Elongation</span>
-          <span class="bench-trend trend-down" id="bench_stretch_resin_trend">▼ -₹0.60 (-0.58%)</span>
+          <span class="bench-trend trend-down" id="bench_stretch_resin_trend">▼ -₹0.40 (-0.35%)</span>
         </div>
       </div>
     </div>
@@ -1390,6 +1402,9 @@
       </div>
     </div>
 
+    <div class="mobile-table-hint" style="display:none; font-size:0.82rem; font-weight:700; color:#1D4ED8; background:#EFF6FF; border:1px solid #BFDBFE; border-radius:8px; padding:8px 12px; margin-bottom:10px; text-align:center;">
+      &larr; Swipe table left/right for USD ($), EUR (&euro;) &amp; WhatsApp Quote &rarr;
+    </div>
     <!-- Table Container -->
     <div class="rates-table-wrap">
       <table class="rates-table">
@@ -1405,192 +1420,216 @@
         </thead>
         <tbody>
           <!-- 1. LD LINER ROLL -->
-          <tr class="prod-row" data-base-inr="153" data-name="LD LINER ROLL">
+          <tr class="prod-row" data-base-inr="132" data-name="LD LINER ROLL">
             <td class="col-sr">1.</td>
             <td class="col-product">
               <span class="prod-name-main">LD LINER ROLL</span>
               <span class="prod-spec-sub">Continuous tubular roll &bull; 20&mu; to 250&mu; &bull; 100% Virgin Prime</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">153/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-down">▼ -₹1.20</span>
+              <div><span class="p-num">132/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-down">▼ -₹0.80</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$1.76</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.43</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.62</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.34</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20LD%20LINER%20ROLL%20at%20153/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20LD%20LINER%20ROLL%20at%20132/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 2. INDUSTRIAL LINER BAG -->
-          <tr class="prod-row" data-base-inr="158" data-name="INDUSTRIAL LINER BAG">
+          <tr class="prod-row" data-base-inr="136" data-name="INDUSTRIAL LINER BAG">
             <td class="col-sr">2.</td>
             <td class="col-product">
               <span class="prod-name-main">INDUSTRIAL LINER BAG</span>
               <span class="prod-spec-sub">Heavy duty drum &amp; carton liners &bull; Side/Bottom gusseted &bull; Puncture proof</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">158/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-up">▲ +₹0.80</span>
+              <div><span class="p-num">136/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-up">▲ +₹0.60</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$1.82</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.47</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.67</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.38</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20INDUSTRIAL%20LINER%20BAG%20at%20158/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20INDUSTRIAL%20LINER%20BAG%20at%20136/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 3. CUSTOM LINER BAG -->
-          <tr class="prod-row" data-base-inr="158" data-name="CUSTOM LINER BAG">
+          <tr class="prod-row" data-base-inr="138" data-name="CUSTOM LINER BAG">
             <td class="col-sr">3.</td>
             <td class="col-product">
               <span class="prod-name-main">CUSTOM LINER BAG</span>
               <span class="prod-spec-sub">Engineered dimensions &amp; micron &bull; 20&mu; to 250&mu; &bull; Bespoke packaging</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">158/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-up">▲ +₹0.80</span>
+              <div><span class="p-num">138/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-up">▲ +₹0.60</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$1.82</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.49</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.67</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.40</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20CUSTOM%20LINER%20BAG%20at%20158/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20CUSTOM%20LINER%20BAG%20at%20138/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 4. LD SHRINK FILM -->
-          <tr class="prod-row" data-base-inr="185" data-name="LD SHRINK FILM">
+          <tr class="prod-row" data-base-inr="144" data-name="LD SHRINK FILM">
             <td class="col-sr">4.</td>
             <td class="col-product">
               <span class="prod-name-main">LD SHRINK FILM</span>
               <span class="prod-spec-sub">Biaxial thermal shrink rolls &bull; Bottle &amp; tile bundling &bull; High tensile strength</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">185/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-down">▼ -₹1.20</span>
+              <div><span class="p-num">144/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-down">▼ -₹0.80</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$2.13</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.56</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.96</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.46</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20LD%20SHRINK%20FILM%20at%20185/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20LD%20SHRINK%20FILM%20at%20144/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 5. STRETCH FILM -->
-          <tr class="prod-row" data-base-inr="175" data-name="STRETCH FILM">
+          <tr class="prod-row" data-base-inr="135" data-name="STRETCH FILM">
             <td class="col-sr">5.</td>
             <td class="col-product">
               <span class="prod-name-main">STRETCH FILM</span>
               <span class="prod-spec-sub">High-dart pallet wrapping film &bull; Manual &amp; machine roll &bull; 300% Pre-stretch</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">175/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-down">▼ -₹0.60</span>
+              <div><span class="p-num">135/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-down">▼ -₹0.40</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$2.01</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.46</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.85</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.37</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20STRETCH%20FILM%20at%20175/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20STRETCH%20FILM%20at%20135/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 6. CUSTOM PRINTED LD BAG -->
-          <tr class="prod-row" data-base-inr="158" data-name="CUSTOM PRINTED LD BAG">
+          <tr class="prod-row" data-base-inr="142" data-name="CUSTOM PRINTED LD BAG">
             <td class="col-sr">6.</td>
             <td class="col-product">
               <span class="prod-name-main">CUSTOM PRINTED LD BAG</span>
               <span class="prod-spec-sub">Up to 8 colour flexo printing &bull; Brand logo &amp; statutory warning &bull; Virgin LDPE</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">158/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-down">▼ -₹1.20</span>
+              <div><span class="p-num">142/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-down">▼ -₹0.80</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$1.82</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.54</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.67</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.44</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20CUSTOM%20PRINTED%20LD%20BAG%20at%20158/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20CUSTOM%20PRINTED%20LD%20BAG%20at%20142/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 7. HDPE LINER BAG / ROLL -->
-          <tr class="prod-row" data-base-inr="148" data-name="HDPE LINER BAG / ROLL">
+          <tr class="prod-row" data-base-inr="124" data-name="HDPE LINER BAG / ROLL">
             <td class="col-sr">7.</td>
             <td class="col-product">
               <span class="prod-name-main">HDPE LINER BAG / ROLL</span>
               <span class="prod-spec-sub">High-density moisture &amp; aroma barrier &bull; Extra tensile stiffness &bull; 15&mu; to 150&mu;</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">148/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-up">▲ +₹0.60</span>
+              <div><span class="p-num">124/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-up">▲ +₹0.50</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$1.70</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.34</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.57</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.26</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20HDPE%20LINER%20BAG%20/%20ROLL%20at%20148/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20HDPE%20LINER%20BAG%20/%20ROLL%20at%20124/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
           </tr>
 
           <!-- 8. PP WOVEN / PACKAGING ROLL -->
-          <tr class="prod-row" data-base-inr="138" data-name="PP WOVEN / PACKAGING ROLL">
+          <tr class="prod-row" data-base-inr="120" data-name="PP WOVEN / PACKAGING ROLL">
             <td class="col-sr">8.</td>
             <td class="col-product">
               <span class="prod-name-main">PP WOVEN / PACKAGING ROLL</span>
               <span class="prod-spec-sub">High-tensile PP packaging rolls &amp; fabric &bull; UV stabilized &bull; Industrial bundling</span>
             </td>
             <td class="col-inr-price">
-              <div><span class="p-num">138/-</span> <span class="price-unit-tag">₹/kg</span></div>
-              <span class="table-trend-badge trend-down">▼ -₹1.10</span>
+              <div><span class="p-num">120/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-down">▼ -₹0.60</span>
             </td>
             <td class="col-usd">
-              <span class="usd-num">$1.59</span> <span class="price-unit-tag">/kg</span>
+              <span class="usd-num">$1.30</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-eur">
-              <span class="eur-num">€1.46</span> <span class="price-unit-tag">/kg</span>
+              <span class="eur-num">€1.22</span> <span class="price-unit-tag">/kg</span>
             </td>
             <td class="col-action">
-              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20PP%20WOVEN%20/%20PACKAGING%20ROLL%20at%20138/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20PP%20WOVEN%20/%20PACKAGING%20ROLL%20at%20120/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
+                Inquire on WhatsApp &rarr;
+              </a>
+            </td>
+          </tr>
+
+          <!-- 9. LDPE SURFACE PROTECTION FILM -->
+          <tr class="prod-row" data-base-inr="148" data-name="LDPE SURFACE PROTECTION FILM">
+            <td class="col-sr">9.</td>
+            <td class="col-product">
+              <span class="prod-name-main">LDPE SURFACE PROTECTION FILM</span>
+              <span class="prod-spec-sub">25&mu; to 100&mu; &bull; Residue-Free Self-Adhesive &bull; Tiles, Laminate, Acrylic &amp; Metal</span>
+            </td>
+            <td class="col-inr-price">
+              <div><span class="p-num">148/-</span> <span class="price-unit-tag">₹/kg</span></div>
+              <span class="table-trend-badge trend-down">▼ -₹0.80</span>
+            </td>
+            <td class="col-usd">
+              <span class="usd-num">$1.60</span> <span class="price-unit-tag">/kg</span>
+            </td>
+            <td class="col-eur">
+              <span class="eur-num">€1.50</span> <span class="price-unit-tag">/kg</span>
+            </td>
+            <td class="col-action">
+              <a href="https://wa.me/919913945550?text=Hello%20Agola%20Polymer,%20I%20am%20interested%20in%20LDPE%20SURFACE%20PROTECTION%20FILM%20at%20148/-%20per%20kg.%20Please%20send%20formal%20quote." class="btn-table-rfq" target="_blank" rel="noopener">
                 Inquire on WhatsApp &rarr;
               </a>
             </td>
@@ -1626,14 +1665,15 @@
         <div class="form-group-custom">
           <label for="est_product">Select Product</label>
           <select id="est_product" class="form-control-custom" onchange="calculateEstimate()">
-            <option value="153">1. LD Liner Roll (₹153/kg)</option>
-            <option value="158">2. Industrial Liner Bag (₹158/kg)</option>
-            <option value="158">3. Custom Liner Bag (₹158/kg)</option>
-            <option value="185">4. LD Shrink Film (₹185/kg)</option>
-            <option value="175">5. Stretch Film (₹175/kg)</option>
-            <option value="158">6. Custom Printed LD Bag (₹158/kg)</option>
-            <option value="148">7. HDPE Liner Bag / Roll (₹148/kg)</option>
-            <option value="138">8. PP Woven / Packaging Roll (₹138/kg)</option>
+            <option value="132">1. LD Liner Roll (₹132/kg)</option>
+            <option value="136">2. Industrial Liner Bag (₹136/kg)</option>
+            <option value="138">3. Custom Liner Bag (₹138/kg)</option>
+            <option value="144">4. LD Shrink Film (₹144/kg)</option>
+            <option value="135">5. Stretch Film (₹135/kg)</option>
+            <option value="142">6. Custom Printed LD Bag (₹142/kg)</option>
+            <option value="124">7. HDPE Liner Bag / Roll (₹124/kg)</option>
+            <option value="120">8. PP Woven / Packaging Roll (₹120/kg)</option>
+            <option value="148">9. LDPE Surface Protection Film (₹148/kg)</option>
           </select>
         </div>
 
@@ -1665,7 +1705,7 @@
           </div>
           <div class="est-row">
             <span class="est-row-label">Effective Unit Rate:</span>
-            <span id="est_unit_rate" style="font-weight:700; color:#22C55E; font-family:'Outfit', sans-serif; font-size:1.1rem;">₹153.00 / kg</span>
+            <span id="est_unit_rate" style="font-weight:700; color:#22C55E; font-family:'Outfit', sans-serif; font-size:1.1rem;">₹132.00 / kg</span>
           </div>
           <div class="est-row">
             <span class="est-row-label">Container Requirement:</span>
@@ -1676,7 +1716,7 @@
               <span class="est-row-label" style="font-size:0.88rem; color:#FFFFFF;">Total Net Estimate:</span>
               <div id="est_total_subtitle" style="font-size:0.75rem; color:#A1A1AA;">Ex-Factory Morbi</div>
             </div>
-            <div id="est_total_val" class="est-total-num">₹4,59,000</div>
+            <div id="est_total_val" class="est-total-num">₹3,96,000</div>
           </div>
         </div>
 
@@ -1973,6 +2013,7 @@
       <div class="footer-col">
         <h3>LLDPE Products</h3>
         <ul class="footer-links">
+          <li><a href="products/surface-protection-film.html">Surface Protection Film</a></li>
           <li><a href="products/ld-liner-roll.html">LD Liner Rolls</a></li>
           <li><a href="products/industrial-liner-bag.html">Industrial Liner Bags</a></li>
           <li><a href="products/custom-liner-bag.html">Custom Liner Bags</a></li>
@@ -1992,7 +2033,7 @@
           <li><a href="tel:+919913945550" style="color:inherit; display:flex; align-items:center; gap:8px;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +91 99139 45550</a></li>
           <li><a href="https://wa.me/919913945550" target="_blank" rel="noopener" style="color:inherit; display:flex; align-items:center; gap:8px;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg> +91 99139 45550</a></li>
                     <li><a href="mailto:info@agolapolymer.in" style="color:inherit; display:flex; align-items:center; gap:8px;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info@agolapolymer.in</a></li>
-          <li style="align-items:flex-start;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:4px; flex-shrink:0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>SURVEY NO. 694p23 / P1(L),<br>Abhay Stone Road,<br>Near Kankuba Farm,<br>Lajai Village,<br>Morbi-363650</span></li>
+          <li style="align-items:flex-start;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:4px; flex-shrink:0;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> <span>SURVEY NO. 694p23 / P1(L),<br>Abhay Stone Road,<br>Near Kankuba Farm,<br>Lajai Village,<br>Morbi-363641</span></li>
         </ul>
       </div>
     </div>
@@ -2044,10 +2085,10 @@
   // State
   let currentCurrency = 'INR';
   let fxRates = {
-    USD: 86.85,
-    EUR: 94.40,
-    GBP: 109.80,
-    AED: 23.65
+    USD: 92.32,
+    EUR: 98.68,
+    GBP: 118.05,
+    AED: 25.15
   };
 
   // Active products and benchmarks
@@ -2089,7 +2130,8 @@
     'stretchResin', // 5. STRETCH FILM (Stretch trend: Red)
     'ldpe',         // 6. CUSTOM PRINTED LD BAG (LDPE trend: Red)
     'hdpe',         // 7. HDPE LINER BAG / ROLL (HDPE trend: Green)
-    'pp'            // 8. PP WOVEN / PACKAGING ROLL (PP trend: Red)
+    'pp',           // 8. PP WOVEN / PACKAGING ROLL (PP trend: Red)
+    'ldpe'          // 9. LDPE SURFACE PROTECTION FILM (LDPE trend: Red)
   ];
 
   // Load pricing configuration directly from assets/js/pricing-config.js
@@ -2097,36 +2139,37 @@
     pricingConfig = window.AGOLA_PRICING_CONFIG || {
       autoUpdateDaily: true,
       products: [
-        { id: 1, name: "LD LINER ROLL", price: 153, specs: "Continuous tubular roll • 20μ to 250μ • 100% Virgin Prime" },
-        { id: 2, name: "INDUSTRIAL LINER BAG", price: 158, specs: "Heavy duty drum & carton liners • Side/Bottom gusseted • Puncture proof" },
-        { id: 3, name: "CUSTOM LINER BAG", price: 158, specs: "Engineered dimensions & micron • 20μ to 250μ • Bespoke packaging" },
-        { id: 4, name: "LD SHRINK FILM", price: 185, specs: "Biaxial thermal shrink rolls • Bottle & tile bundling • High tensile strength" },
-        { id: 5, name: "STRETCH FILM", price: 175, specs: "High-dart pallet wrapping film • Manual & machine roll • 300% Pre-stretch" },
-        { id: 6, name: "CUSTOM PRINTED LD BAG", price: 158, specs: "Up to 8 colour flexo printing • Brand logo & statutory warning • Virgin LDPE" },
-        { id: 7, name: "HDPE LINER BAG / ROLL", price: 148, specs: "High-density moisture & aroma barrier • Extra tensile stiffness • 15μ to 150μ" },
-        { id: 8, name: "PP WOVEN / PACKAGING ROLL", price: 138, specs: "High-tensile PP packaging rolls & fabric • UV stabilized • Industrial bundling" }
+        { id: 1, name: "LD LINER ROLL", price: 132, specs: "Continuous tubular roll • 20μ to 250μ • 100% Virgin Prime" },
+        { id: 2, name: "INDUSTRIAL LINER BAG", price: 136, specs: "Heavy duty drum & carton liners • Side/Bottom gusseted • Puncture proof" },
+        { id: 3, name: "CUSTOM LINER BAG", price: 138, specs: "Engineered dimensions & micron • 20μ to 250μ • Bespoke packaging" },
+        { id: 4, name: "LD SHRINK FILM", price: 144, specs: "Biaxial thermal shrink rolls • Bottle & tile bundling • High tensile strength" },
+        { id: 5, name: "STRETCH FILM", price: 135, specs: "High-dart pallet wrapping film • Manual & machine roll • 300% Pre-stretch" },
+        { id: 6, name: "CUSTOM PRINTED LD BAG", price: 142, specs: "Up to 8 colour flexo printing • Brand logo & statutory warning • Virgin LDPE" },
+        { id: 7, name: "HDPE LINER BAG / ROLL", price: 124, specs: "High-density moisture & aroma barrier • Extra tensile stiffness • 15μ to 150μ" },
+        { id: 8, name: "PP WOVEN / PACKAGING ROLL", price: 120, specs: "High-tensile PP packaging rolls & fabric • UV stabilized • Industrial bundling" },
+        { id: 9, name: "LDPE SURFACE PROTECTION FILM", price: 148, specs: "25μ to 100μ • Residue-Free Self-Adhesive • Tiles, Laminate, Acrylic & Metal" }
       ],
       resinBenchmarks: {
-        lldpe: 140.00,
-        ldpe: 172.00,
-        hdpe: 114.00,
-        pp: 110.00,
-        mlldpe: 116.00,
-        stretchResin: 102.80
+        lldpe: 112.60,
+        ldpe: 121.20,
+        hdpe: 105.00,
+        pp: 101.40,
+        mlldpe: 125.80,
+        stretchResin: 113.60
       },
       dailyChanges: {
-        lldpe: 0.80,        // 🟢 Green ▲ +₹0.80 (+0.57%)
-        ldpe: -1.20,        // 🔴 Red   ▼ -₹1.20 (-0.70%)
-        hdpe: 0.60,         // 🟢 Green ▲ +₹0.60 (+0.53%)
-        pp: -1.10,          // 🔴 Red   ▼ -₹1.10 (-1.00%)
-        mlldpe: 0.90,       // 🟢 Green ▲ +₹0.90 (+0.78%)
-        stretchResin: -0.60 // 🔴 Red   ▼ -₹0.60 (-0.58%)
+        lldpe: 0.60,        // 🟢 Green ▲ +₹0.60 (+0.53%)
+        ldpe: -0.80,        // 🔴 Red   ▼ -₹0.80 (-0.66%)
+        hdpe: 0.50,         // 🟢 Green ▲ +₹0.50 (+0.48%)
+        pp: -0.60,          // 🔴 Red   ▼ -₹0.60 (-0.59%)
+        mlldpe: 0.80,       // 🟢 Green ▲ +₹0.80 (+0.64%)
+        stretchResin: -0.40 // 🔴 Red   ▼ -₹0.40 (-0.35%)
       },
       defaultForex: {
-        USD: 86.85,
-        EUR: 94.40,
-        GBP: 109.80,
-        AED: 23.65
+        USD: 92.32,
+        EUR: 98.68,
+        GBP: 118.05,
+        AED: 25.15
       }
     };
 
@@ -2145,7 +2188,7 @@
   function applyDailyMarketDynamic() {
     if (!pricingConfig || !pricingConfig.autoUpdateDaily) return;
 
-    const baseUsd = (pricingConfig.defaultForex && pricingConfig.defaultForex.USD) ? pricingConfig.defaultForex.USD : 86.85;
+    const baseUsd = (pricingConfig.defaultForex && pricingConfig.defaultForex.USD) ? pricingConfig.defaultForex.USD : 92.32;
     const currentUsd = fxRates.USD || baseUsd;
     const forexRatio = currentUsd / baseUsd;
 
@@ -2181,8 +2224,10 @@
         const basePrice = orig[key] || 100.00;
         let changeINR = 0;
         let pct = 0;
+        let currentPrice = Math.round(basePrice * 100) / 100;
 
         // 1. Check if explicit dailyChanges is configured (e.g. from pricing-config.js)
+        // Base price in config already reflects today's market spot; do not double-add changeINR.
         if (pricingConfig.dailyChanges && pricingConfig.dailyChanges[key] !== undefined && pricingConfig.dailyChanges[key] !== null) {
           changeINR = parseFloat(pricingConfig.dailyChanges[key]);
           pct = ((changeINR / basePrice) * 100).toFixed(2);
@@ -2194,9 +2239,9 @@
           const dir = resinDirections[key] || 1;
           changeINR = Math.round(dir * mag * 10) / 10;
           pct = ((changeINR / basePrice) * 100).toFixed(2);
+          currentPrice = Math.round((basePrice + changeINR) * 100) / 100;
         }
 
-        const currentPrice = Math.round((basePrice + changeINR) * 100) / 100;
         rawBenchmarks[key] = currentPrice;
         benchmarkTrends[key] = {
           diffINR: changeINR,
@@ -2205,15 +2250,9 @@
       });
     }
 
-    // Update products dynamically based on weighted polymer raw material parity
+    // Preserve configured factory spot product rates without unintended cross-resin scaling
     if (pricingConfig.products && pricingConfig.products.length > 0) {
-      const lldpeBase = (pricingConfig.resinBenchmarks && pricingConfig.resinBenchmarks.lldpe) || 140.00;
-      const prodRatio = rawBenchmarks.lldpe ? (rawBenchmarks.lldpe / lldpeBase) : forexRatio;
-
-      activeProducts = pricingConfig.products.map(p => ({
-        ...p,
-        price: Math.round((p.price * prodRatio) * 2) / 2
-      }));
+      activeProducts = pricingConfig.products.map(p => ({ ...p }));
     }
   }
 
@@ -2297,9 +2336,9 @@
   // Update All Product and Benchmark Prices on Page
   function updateAllPrices() {
     // 1. Raw Benchmarks Cards & Stock-Market Badges
-    const benchStretchVal = rawBenchmarks.stretchResin || rawBenchmarks.stretch || 102.80;
-    const benchHdpeVal = rawBenchmarks.hdpe || 114.00;
-    const benchPpVal = rawBenchmarks.pp || 110.00;
+    const benchStretchVal = rawBenchmarks.stretchResin || rawBenchmarks.stretch || 113.60;
+    const benchHdpeVal = rawBenchmarks.hdpe || 105.00;
+    const benchPpVal = rawBenchmarks.pp || 101.40;
 
     const resinKeyMap = [
       { key: 'lldpe', priceId: 'bench_lldpe', trendId: 'bench_lldpe_trend', tickTrendId: 'tick_lldpe_trend', tickTrendId2: 'tick_lldpe_trend_2' },
@@ -2491,7 +2530,7 @@
     const prodSelect = document.getElementById('est_product');
     if (!prodSelect || prodSelect.options.length === 0) return;
 
-    const baseInrPerKg = parseFloat(prodSelect.value) || 153;
+    const baseInrPerKg = parseFloat(prodSelect.value) || 132;
     const prodText = prodSelect.options[prodSelect.selectedIndex].text.split('(')[0].trim();
     
     const qty = parseInt(document.getElementById('est_qty').value) || 3000;

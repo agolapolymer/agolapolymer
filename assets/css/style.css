@@ -291,6 +291,7 @@ img { max-width: 100%; height: auto; display: block; }
   max-width: 1260px;
   margin: 0 auto;
   padding: 0;
+  overflow: visible !important;
 }
 
 /* The Floating Capsule Pill Container (Pure 2D Black Glass / Smoked Glass Design) */
@@ -1415,10 +1416,18 @@ img { max-width: 100%; height: auto; display: block; }
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+.site-footer .container {
+  overflow: visible !important;
+}
+
 .footer-grid {
   display: grid;
-  grid-template-columns: 34% 20% 22% 24%;
-  gap: 40px;
+  grid-template-columns: 1.45fr 0.9fr 1.05fr 1.25fr;
+  gap: 36px;
+}
+
+.footer-col {
+  min-width: 0;
 }
 
 .footer-logo {
@@ -1988,6 +1997,46 @@ select.form-control {
   padding: 0 26px 24px 26px;
 }
 
+.prod-faq-section {
+  background: #FFFFFF;
+  padding: 75px 0;
+  border-top: 1px solid #E2E8F0;
+}
+
+.all-products-strip {
+  background: #F8FAFC;
+  padding: 40px 0;
+  border-top: 1px solid #E2E8F0;
+}
+
+.all-products-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.all-products-pills a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 15px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 9999px;
+  color: #0F172A;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.all-products-pills a:hover {
+  border-color: #2563EB;
+  color: #1D4ED8;
+  background: #EFF6FF;
+}
+
 /* ==========================================================================
    FLOATING WHATSAPP & MOBILE ACTION BAR
    ========================================================================== */
@@ -2046,39 +2095,45 @@ select.form-control {
 }
 
 .mobile-sticky-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.mobile-sticky-grid > a {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.btn-mobile-call,
+.btn-mobile-whatsapp,
+.btn-mobile-quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 11px 10px;
+  border-radius: 9999px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-decoration: none;
 }
 
 .btn-mobile-call {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
   background: #FFFFFF;
   color: #0A0A0C;
-  padding: 12px 14px;
-  border-radius: 9999px;
-  font-family: 'Outfit', sans-serif;
-  font-size: 0.90rem;
-  font-weight: 800;
-  text-decoration: none;
 }
 
 .btn-mobile-whatsapp {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
   background: #25D366;
   color: #FFFFFF;
-  padding: 12px 14px;
-  border-radius: 9999px;
-  font-family: 'Outfit', sans-serif;
-  font-size: 0.90rem;
-  font-weight: 800;
-  text-decoration: none;
+}
+
+.btn-mobile-quote {
+  background: #2563EB;
+  color: #FFFFFF;
 }
 
 /* ==========================================================================

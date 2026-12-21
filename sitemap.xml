@@ -6,7 +6,7 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://agolapolymer.in/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/pricing.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/calculator.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -77,7 +77,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/about.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -87,7 +87,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/use-cases.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -97,7 +97,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/contact.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/faq.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -129,7 +129,7 @@
   <!-- Global Export Hub & Regional Country Corridors -->
   <url>
     <loc>https://agolapolymer.in/export/index.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -169,7 +169,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/middle-east-uae-saudi.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/usa-uk-canada.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/europe-eu.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -289,7 +289,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/africa-kenya-nigeria-south-africa.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -331,7 +331,7 @@
   <!-- Multilingual Export Trade Portals (International CTR & Hreflang) -->
   <url>
     <loc>https://agolapolymer.in/export/ar.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -371,7 +371,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/es.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -411,7 +411,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/fr.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -451,7 +451,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/de.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -491,7 +491,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/tr.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -531,7 +531,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/pt.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -571,7 +571,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/ru.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -611,7 +611,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/sw.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -651,7 +651,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/export/hi.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://agolapolymer.in/"/>
@@ -690,10 +690,10 @@
     </image:image>
   </url>
 
-  <!-- Canonical Product Pages (10 Core Products) -->
+  <!-- Canonical Product Pages (11 Core Products) -->
   <url>
     <loc>https://agolapolymer.in/products/ld-liner-roll.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -704,7 +704,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/industrial-liner-bag.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -715,7 +715,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/food-grade-liner-bag.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -726,7 +726,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/custom-liner-bag.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -737,7 +737,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/stretch-film.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -748,7 +748,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/ld-shrink-film.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -759,7 +759,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/garbage-bag.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -770,7 +770,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/printed-ld-bag.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -781,7 +781,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/mulch-film.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -792,7 +792,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/products/silage-film.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -801,11 +801,47 @@
       <image:caption>Airtight 5-layer UV-stabilized 25-micron LLDPE silage wrap film (HS 3920.10.99) for dairy green fodder round bale fermentation and global export</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://agolapolymer.in/products/surface-protection-film.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/ldpe-surface-protection-film-roll-manufacturer-india-agola-polymer.jpg</image:loc>
+      <image:title>LDPE Surface Protection Film Roll Manufacturer India - Agola Polymer</image:title>
+      <image:caption>Self-adhesive LDPE surface protection masking film rolls (25-100 micron, clear, translucent blue, black and white) on pure white background manufactured in Morbi Gujarat India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/surface-protection-film-for-ceramic-vitrified-tiles-morbi.jpg</image:loc>
+      <image:title>Scratch Protection Film for Ceramic and Vitrified Tiles Morbi India</image:title>
+      <image:caption>Residue-free low-tack blue self-adhesive LDPE surface protection film shielding polished GVT and PGVT vitrified ceramic tiles in Morbi Gujarat</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/decorative-laminate-sunmica-protective-film-roll.jpg</image:loc>
+      <image:title>Protective Film Roll for Decorative Sunmica and HPL Laminate Sheets</image:title>
+      <image:caption>Clean-peel LDPE protective masking film applied over glossy and matte woodgrain Sunmica HPL laminate sheets</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/acrylic-pmma-sheet-scratch-protection-film-peel.jpg</image:loc>
+      <image:title>Acrylic PMMA Sheet Surface Protection Film for Laser Cutting and Fabrication</image:title>
+      <image:caption>Optical-grade residue-free LDPE scratch masking film peeling cleanly off crystal-clear cast acrylic PMMA sheets during CNC routing and shipping</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/pvc-wpc-acp-panel-surface-masking-film.jpg</image:loc>
+      <image:title>PVC, WPC Board, UPVC Profile and ACP Cladding Panel UV Protection Film</image:title>
+      <image:caption>UV-stabilized blue and black-white co-extruded surface masking film protecting PVC foam boards, WPC doors, UPVC profiles and ACP facade sheets</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://agolapolymer.in/assets/images/stainless-steel-aluminium-sheet-protective-film-india.jpg</image:loc>
+      <image:title>Stainless Steel and Aluminium Sheet Metal Surface Protection Film India</image:title>
+      <image:caption>High-elongation protective film for brushed stainless steel, mirror SS 304 coils and anodized aluminium sheets preventing fabrication abrasion</image:caption>
+    </image:image>
+  </url>
 
   <!-- Technical Blog Articles -->
   <url>
     <loc>https://agolapolymer.in/blog/ldpe-liner-bags-for-fertilizer-sugar-masterbatch-tile-adhesive-charcoal-bags.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -841,7 +877,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/lldpe-ldpe-liner-bags-for-pharma-chemical-in-ankleshwar.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -863,7 +899,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/global-polymer-prices-today.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -873,7 +909,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/crude-oil-volatility-lldpe-plastic-manufacturing-impact.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -883,7 +919,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/how-to-choose-lldpe-liner-bags.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -893,7 +929,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-liner-roll-ultimate-guide.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -903,7 +939,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/ld-shrink-stretch-film-transit-damage.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -913,7 +949,7 @@
   </url>
   <url>
     <loc>https://agolapolymer.in/blog/silage-mulch-film-crop-yield-guide.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>

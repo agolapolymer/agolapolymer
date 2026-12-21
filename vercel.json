@@ -54,6 +54,10 @@
     { "source": "/shopping-bag.html", "destination": "/products.html", "permanent": true },
     { "source": "/products/shopping-bag.html", "destination": "/products.html", "permanent": true },
     { "source": "/silage-film.html", "destination": "/products/silage-film.html", "permanent": true },
-    { "source": "/stretch-film.html", "destination": "/products/stretch-film.html", "permanent": true }
+    { "source": "/stretch-film.html", "destination": "/products/stretch-film.html", "permanent": true },
+    { "source": "/surface-protection-film.html", "destination": "/products/surface-protection-film.html", "permanent": true },
+    { "source": "/products", "destination": "/products.html", "permanent": true },
+    { "source": "/pricing", "destination": "/pricing.html", "permanent": true },
+    { "source": "/export", "destination": "/export/index.html", "permanent": true }
   ]
 }

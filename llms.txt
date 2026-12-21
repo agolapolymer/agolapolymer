@@ -5,7 +5,7 @@
 ## Factory & Export Desk Profile
 - Legal Name: Agola Polymer
 - Website: https://agolapolymer.in/
-- Plant Address: Survey No. 694p23 / P1(L), Abhay Stone Road, Near Kankuba Farm, Lajai Village, Morbi - 363650, Gujarat, India
+- Plant Address: Survey No. 694p23 / P1(L), Abhay Stone Road, Near Kankuba Farm, Lajai Village, Morbi - 363641, Gujarat, India
 - Nearest Export Port: Mundra Port & Kandla (Deendayal) Port (~180 km road corridor)
 - Phone / WhatsApp Export & Sales Desk: +91-99139-45550
 - Email: info@agolapolymer.in
@@ -18,13 +18,14 @@
 - [Global Export Hub & 20-Port Transit Finder](https://agolapolymer.in/export/index.html): Sea transit times from Mundra Port to 20+ global seaports, FCL payload tables, and customs documentation guide.
 - [Live Polymer Prices Today ($/MT, EUR/MT, INR/Kg)](https://agolapolymer.in/pricing.html): Daily LLDPE, LDPE, HDPE, PP raw resin market benchmarks and factory film pricing index.
 - [Bag Weight, Micron & Yield Calculator](https://agolapolymer.in/calculator.html): Interactive tool computing single bag weight (grams), pieces per kg, gauge/mil conversions, and roll net weight.
-- [Full Product Catalog](https://agolapolymer.in/products.html): Directory of all 10 LLDPE/LDPE industrial, food-contact, retail, and agricultural lines.
+- [Full Product Catalog](https://agolapolymer.in/products.html): Directory of all 11 LLDPE/LDPE industrial, surface protection, food-contact, retail, and agricultural lines.
 - [About Factory & E-E-A-T Credentials](https://agolapolymer.in/about.html): 10+ years of blown/cast film extrusion expertise in Morbi, Gujarat.
 - [Industries Served](https://agolapolymer.in/use-cases.html): Ceramic tiles, chemical drums, spice/tea/dairy food processing, pharmaceuticals, 3PL warehousing, dairy silage & horticulture.
 - [Buyer & Export FAQs](https://agolapolymer.in/faq.html): Answers on MOQ, tolerances, Incoterms, HS codes, and lead times.
 - [Direct Factory Contact & RFQ](https://agolapolymer.in/contact.html): 15-minute factory quotation desk.
 
-## Canonical Product Catalog (10 Product Lines & HS Codes)
+## Canonical Product Catalog (11 Product Lines & HS Codes)
+- [LDPE Surface Protection Film (HS 3919.90.90)](https://agolapolymer.in/products/surface-protection-film.html): Residue-free self-adhesive LDPE scratch and UV protection film (25–100 microns, Low/Medium/High Tack, 100–1500 mm slit width, up to 3-color logo print) for ceramic/vitrified tiles, Sunmica laminates, acrylic PMMA, PVC/WPC/ACP boards & steel sheets.
 - [LD Liner Roll (HS 3920.10.12)](https://agolapolymer.in/products/ld-liner-roll.html): Continuous virgin LLDPE tubular rolls and flat sheeting, 20–250 microns, widths up to 3000 mm.
 - [Industrial Liner Bag (HS 3923.21.00)](https://agolapolymer.in/products/industrial-liner-bag.html): Heavy-duty drum liners (200L/55-gal), FIBC jumbo liners, and chemical octabin liners, 75–250 microns.
 - [Food Grade Liner Bag (HS 3923.21.00)](https://agolapolymer.in/products/food-grade-liner-bag.html): US FDA 21 CFR 177.1520 & IS 10146 odorless virgin liners for milk powder, spices, tea, coffee, sugar & grains.
