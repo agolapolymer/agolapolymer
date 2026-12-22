@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Poly Bag Micron Calculator | 250 &amp; 400 Gauge to Micron</title>
-  <meta name="description" content="Free poly bag micron calculator: convert 100, 250 &amp; 400 gauge to micron instantly, calculate LDPE bag weight in grams, pieces per kg &amp; container load.">
-  <meta name="keywords" content="poly bag micron calculator, 250 gauge to micron, 400 gauge to micron, 100 gauge to micron, poly bag weight calculator, LDPE bag weight formula grams per bag, LLDPE micron to gauge converter, mil to micron chart, plastic film roll length weight calculator, pieces per kg formula, 20ft 40ft container plastic packaging load calculator">
+  <title>Gauge to Micron Converter (250G = 62.5&mu;) | Poly Bag Tool</title>
+  <meta name="description" content="Convert 100, 150, 200, 250, 300 &amp; 400 gauge to micron instantly (250G = 62.5&mu;, 400G = 100&mu;). Calculate poly bag weight, pcs/kg &amp; container load free.">
+  <meta name="keywords" content="poly bag micron calculator, 250 gauge to micron, 400 gauge to micron, 200 gauge to micron, 150 gauge to micron, 300 gauge to micron, 100 gauge to micron, poly bag weight calculator, LDPE bag weight formula grams per bag, LLDPE micron to gauge converter, mil to micron chart, pieces per kg formula, 20ft 40ft container plastic packaging load calculator">
   <meta name="author" content="Agola Polymer">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="distribution" content="global">
@@ -20,12 +20,12 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Agola Polymer">
   <meta property="og:url" content="https://agolapolymer.in/calculator.html">
-  <meta property="og:title" content="Poly Bag Micron Calculator | 250 &amp; 400 Gauge to Micron | Agola Polymer">
-  <meta property="og:description" content="Free poly bag micron calculator: convert 100, 250 &amp; 400 gauge to micron, calculate LDPE bag weight, mil thickness, pieces per kg &amp; container load.">
+  <meta property="og:title" content="Gauge to Micron Converter (250G = 62.5&mu;) | Poly Bag Tool | Agola Polymer">
+  <meta property="og:description" content="Convert 100, 150, 200, 250, 300 &amp; 400 gauge to micron instantly (250G = 62.5&mu;, 400G = 100&mu;). Calculate poly bag weight, pcs/kg &amp; container load free.">
   <meta property="og:image" content="https://agolapolymer.in/assets/images/calculator-banner.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Poly Bag Micron Calculator | 250 &amp; 400 Gauge to Micron | Agola Polymer">
-  <meta name="twitter:description" content="Convert 250 &amp; 400 gauge to micron and compute LDPE/LLDPE/HDPE bag weights, mil thickness, and yield per kg with Agola Polymer's free engineering tool.">
+  <meta name="twitter:title" content="Gauge to Micron Converter (250G = 62.5&mu;) | Poly Bag Tool">
+  <meta name="twitter:description" content="Convert 150, 200, 250, 300 &amp; 400 gauge to micron and compute LDPE/LLDPE bag weight, mil thickness &amp; pieces per kg free.">
   <meta name="twitter:image" content="https://agolapolymer.in/assets/images/calculator-banner.jpg">
 
   <!-- Favicon -->
@@ -94,10 +94,10 @@
           },
           {
             "@type": "Question",
-            "name": "How many microns are in 100 gauge poly film?",
+            "name": "How many microns are in 100, 150, 200, 250, 300, and 400 gauge poly film?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "100 gauge is equal to 25 microns (0.025 mm) or 1.0 Mil (0.001 inch). The conversion formula is: Microns = Gauge / 4, and Gauge = Microns × 4."
+              "text": "Divide Indian gauge by 4 to get microns: 100 gauge = 25 microns, 150 gauge = 37.5 microns, 200 gauge = 50 microns, 250 gauge = 62.5 microns, 300 gauge = 75 microns, and 400 gauge = 100 microns (4 Mil)."
             }
           },
           {
@@ -136,6 +136,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
 
   <style>
     /* Dedicated Calculator Page Styling */
@@ -919,6 +921,31 @@
       </div>
     </div>
 
+    <div style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:16px; padding:28px; margin-bottom:28px;">
+      <h3 style="font-size:1.2rem; color:#0F172A; margin-bottom:8px;">Gauge to Micron Conversion Chart (100G – 600G Poly Film &amp; Liner Reference)</h3>
+      <p style="font-size:0.9rem; color:#475569; margin:0 0 14px;">Formula: <strong>1 Micron (&mu;m) = 4 Gauge</strong> &bull; Divide Gauge by 4 to get Microns (e.g., <strong>250 Gauge &divide; 4 = 62.5 Micron</strong>).</p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:0.89rem; text-align:left; background:#fff; border-radius:10px; overflow:hidden;">
+          <thead>
+            <tr style="background:#0F172A; color:#fff;">
+              <th style="padding:11px 15px;">Indian Gauge</th>
+              <th style="padding:11px 15px;">Microns (&mu;m)</th>
+              <th style="padding:11px 15px;">US Mil</th>
+              <th style="padding:11px 15px;">Recommended Packaging Product</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #E2E8F0;"><td style="padding:10px 15px;"><strong>100 Gauge</strong></td><td style="padding:10px 15px;">25 &mu;m</td><td style="padding:10px 15px;">0.98 Mil</td><td style="padding:10px 15px;"><a href="products/stretch-film.html" style="color:#1D4ED8; font-weight:600;">Pallet Stretch Film</a> &amp; <a href="products/silage-film.html" style="color:#1D4ED8; font-weight:600;">25&mu; Silage Film</a></td></tr>
+            <tr style="border-bottom:1px solid #E2E8F0;"><td style="padding:10px 15px;"><strong>150 Gauge</strong></td><td style="padding:10px 15px;">37.5 &mu;m</td><td style="padding:10px 15px;">1.48 Mil</td><td style="padding:10px 15px;"><a href="products/surface-protection-film.html" style="color:#1D4ED8; font-weight:600;">LDPE Surface Protection Film</a> &amp; <a href="products/printed-ld-bag.html" style="color:#1D4ED8; font-weight:600;">Printed Bags</a></td></tr>
+            <tr style="border-bottom:1px solid #E2E8F0;"><td style="padding:10px 15px;"><strong>200 Gauge</strong></td><td style="padding:10px 15px;">50 &mu;m</td><td style="padding:10px 15px;">1.97 Mil</td><td style="padding:10px 15px;"><a href="products/ld-liner-roll.html" style="color:#1D4ED8; font-weight:600;">LD Liner Roll</a> &amp; <a href="products/food-grade-liner-bag.html" style="color:#1D4ED8; font-weight:600;">FDA Food Liner Bags</a></td></tr>
+            <tr style="border-bottom:1px solid #E2E8F0;"><td style="padding:10px 15px;"><strong>250 Gauge</strong></td><td style="padding:10px 15px;">62.5 &mu;m</td><td style="padding:10px 15px;">2.46 Mil</td><td style="padding:10px 15px;"><a href="products/custom-liner-bag.html" style="color:#1D4ED8; font-weight:600;">Custom LLDPE Liner Bags</a> &amp; <a href="products/garbage-bag.html" style="color:#1D4ED8; font-weight:600;">Garbage Bags</a></td></tr>
+            <tr style="border-bottom:1px solid #E2E8F0;"><td style="padding:10px 15px;"><strong>300 Gauge</strong></td><td style="padding:10px 15px;">75 &mu;m</td><td style="padding:10px 15px;">2.95 Mil</td><td style="padding:10px 15px;"><a href="products/ld-shrink-film.html" style="color:#1D4ED8; font-weight:600;">LD Thermal Shrink Film</a> &amp; Export Box Liners</td></tr>
+            <tr><td style="padding:10px 15px;"><strong>400 – 500 Gauge</strong></td><td style="padding:10px 15px;">100 – 125 &mu;m</td><td style="padding:10px 15px;">3.94 – 4.92 Mil</td><td style="padding:10px 15px;"><a href="products/industrial-liner-bag.html" style="color:#1D4ED8; font-weight:600;">200L Chemical Drum &amp; FIBC Jumbo Liners</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
     <div style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:16px; padding:28px; margin-bottom:32px;">
       <h3 style="font-size:1.2rem; color:#0F172A; margin-bottom:14px;">Typical Export Micron &amp; Container Loading Reference (Ex-Mundra Port)</h3>
       <div style="overflow-x:auto;">
@@ -943,6 +970,10 @@
 
     <div style="display:grid; gap:14px;">
       <h3 style="font-size:1.2rem; color:#0F172A; margin-bottom:4px;">Frequently Asked Technical Calculation Questions</h3>
+      <div style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:12px; padding:18px 22px;">
+        <h4 style="font-size:1rem; color:#0F172A; margin-bottom:6px;">How many microns is 150, 200, 250, 300, or 400 gauge polythene?</h4>
+        <p style="font-size:0.9rem; color:#475569; margin:0; line-height:1.65;">Simply divide Indian gauge by 4: <strong>100G = 25&mu;</strong>, <strong>150G = 37.5&mu;</strong>, <strong>200G = 50&mu;</strong>, <strong>250G = 62.5&mu;</strong>, <strong>300G = 75&mu;</strong>, and <strong>400G = 100&mu;</strong>.</p>
+      </div>
       <div style="background:#F8FAFC; border:1px solid #E2E8F0; border-radius:12px; padding:18px 22px;">
         <h4 style="font-size:1rem; color:#0F172A; margin-bottom:6px;">Does side gusset width change the poly bag weight calculation?</h4>
         <p style="font-size:0.9rem; color:#475569; margin:0; line-height:1.65;">Yes. For a gusseted box or drum liner, substitute <strong>Effective Flat Width = Face Width + Gusset Depth</strong> in the Width (W) input field above. For example, a 22" + 14" gusset liner has an open flat width of 36 inches.</p>
